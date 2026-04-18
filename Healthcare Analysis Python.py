@@ -35,7 +35,7 @@ for col in str_proper:
 print(df[str_proper].head())
 
 df.to_csv('D:\T4Teq\My Projects\Healthcare Surgery Analysis\output.csv')
-'''
+
 from sqlalchemy import create_engine
 username = 'root'
 password = 'root'
