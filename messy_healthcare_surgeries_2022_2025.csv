@@ -1,0 +1,1601 @@
+Patient ID,Hospital,Surgery Type,Surgery Category,Surgery Date,Cost,Length Of Stay,Insurance Covered,Patient Satisfaction,Region
+PAT10912,CITY CARE,Knee Replacement,Major,"Aug 23, 2023",267838.59,6,No,1.7,Rural
+PAT10772,CITY CARE,Appendectomy,major,06-18-2024,-16610.84,2,NO,6.4,Urban
+PAT11037,Green Valley Hosp,Knee Replacement,major,14-01-2023,167401.13,7,No,4.8,Rural
+PAT11106,City Care,Gallbladder Removal,MINOR,10-12-2023,105087.07,2,NO,2.7,urban
+PAT10263,Apollo Med,Knee Replacement,Major,01-30-2024,40916.8,ten,No,3.3,Urban
+PAT11029,city care,Gallbladder Removal,Minor,10-22-2023,31737.17,8,NO,2.8,Semi-Urban
+PAT10935,CITY CARE,Cataract,major,"May 18, 2024",163619.05,ten,NO,,Semi-Urban
+PAT11439,Green Valley Hosp,Appendectomy,major,"Nov 25, 2022",163770.35,7,No,3.2,Semi-Urban
+PAT10031,city care,Appendectomy,major,10-21-2025,94890.48,1,NO,1.6,Rural
+PAT10512,CITY CARE,Gallbladder Removal,Major,"Jul 17, 2025",119492.88,2,yes,1.4,Urban
+PAT10061,City Care,Knee Replacement,MINOR,"Feb 11, 2025",67448,6,NO,3,Rural
+PAT10278,city care,Gallbladder Removal,MINOR,30-08-2023,,2,yes,3.8,urban
+PAT10233,City Care,Bypass Surgery,major,03-30-2024,241543.19,ten,Yes,4.1,Rural
+PAT10569,City Care,Bypass Surgery,major,03-12-2023,189538.76,14,yes,2.3,Semi-Urban
+PAT10798,city care,Gallbladder Removal,Minor,"Jul 12, 2024",110271.1,5,NO,3.3,Rural
+PAT10449,CITY CARE,Appendectomy,major,20-01-2022,162693.19,13,No,2.4,urban
+PAT10235,City Care,Gallbladder Removal,MINOR,26-02-2025,261134.67,14,No,4.1,Semi-Urban
+PAT11324,city care,Knee Replacement,Minor,"Feb 13, 2022",177958.85,4,No,3.8,Semi-Urban
+PAT10973,city care,Cataract,Major,"Nov 11, 2023",297903.64,1,NO,1.7,urban
+PAT10050,Apollo Med,Gallbladder Removal,major,30-06-2022,125161.42,8,Yes,4.2,urban
+PAT10813,Apollo Med,Bypass Surgery,Major,19-09-2025,36848.99,1,Yes,2.8,Semi-Urban
+PAT10229,Green Valley Hosp,Bypass Surgery,MINOR,03-02-2025,70838.48,1,NO,,Rural
+PAT10903,city care,Knee Replacement,major,01-10-2025,62291.72,7,NO,4.2,Rural
+PAT11421,city care,Knee Replacement,Minor,28-06-2022,103835.64,6,No,2.5,Semi-Urban
+PAT10909,City Care,Cataract,Major,"Apr 27, 2024",257128.41,14,No,4.9,Urban
+PAT10169,CITY CARE,Knee Replacement,Minor,"Jul 19, 2023",5586.58,5,yes,1.5,Semi-Urban
+PAT11088,Apollo Med,Gallbladder Removal,Minor,12-23-2022,219631.71,12,No,2.9,Urban
+PAT11161,CITY CARE,Cataract,Minor,07-08-2025,69992.85,11,Yes,2.9,Rural
+PAT10499,Apollo Med,Cataract,MINOR,07-07-2022,81287.06,5,No,3.9,Urban
+PAT10042,Green Valley Hosp,Appendectomy,MINOR,26-03-2025,256938.98,11,Yes,3.5,Semi-Urban
+PAT11183,Green Valley Hosp,Appendectomy,MINOR,26-02-2024,240322.96,12,NO,2.8,Rural
+PAT11010,city care,Gallbladder Removal,Major,"Mar 21, 2025",117666.3,ten,yes,4,Semi-Urban
+PAT10722,Apollo Med,Knee Replacement,Major,04-01-2022,47799.15,3,yes,2.7,Urban
+PAT11310,Apollo Med,Cataract,major,02-07-2025,95239.02,1,No,7.7,Semi-Urban
+PAT10838,Apollo Med,Knee Replacement,Minor,"Jan 30, 2025",226144.96,1,yes,3.5,Rural
+PAT10587,Green Valley Hosp,Knee Replacement,major,06-08-2024,88346.77,7,Yes,4.9,Urban
+PAT11040,CITY CARE,Gallbladder Removal,MINOR,12-02-2023,116346.08,14,No,3.1,Semi-Urban
+PAT11126,city care,Appendectomy,MINOR,12-10-2024,14118.71,3,yes,7.1,Semi-Urban
+PAT11071,CITY CARE,Cataract,Minor,03-09-2022,121376.75,11,yes,2.2,Semi-Urban
+PAT10715,Green Valley Hosp,Cataract,MINOR,10-27-2022,176218.57,3,No,2.7,Urban
+PAT10646,Green Valley Hosp,Appendectomy,Major,"Apr 13, 2022",146948.26,3,yes,3.8,urban
+PAT10348,CITY CARE,Knee Replacement,Minor,"Jul 06, 2025",-45683.67,14,Yes,,Urban
+PAT11109,Green Valley Hosp,Knee Replacement,Minor,04-01-2023,248714.83,8,yes,5.5,Urban
+PAT10756,city care,Cataract,Major,"Jan 09, 2024",116250.23,13,No,1.7,urban
+PAT11397,City Care,Gallbladder Removal,major,14-09-2025,155980.43,11,NO,2.9,urban
+PAT10735,City Care,Knee Replacement,Minor,08-06-2025,12879.05,9,NO,2.5,urban
+PAT11321,Green Valley Hosp,Gallbladder Removal,Major,"Mar 22, 2023",141032.3,13,NO,,Rural
+PAT10167,City Care,Bypass Surgery,Major,01-10-2025,94416.14,6,Yes,1.2,Rural
+PAT11142,city care,Knee Replacement,Minor,12-08-2023,347041.71,7,Yes,2.4,Semi-Urban
+PAT10644,Apollo Med,Knee Replacement,Major,14-11-2024,90973.87,13,Yes,2.2,Semi-Urban
+PAT10196,Apollo Med,Gallbladder Removal,Minor,12-09-2023,146853.65,9,No,4.5,urban
+PAT11120,CITY CARE,Knee Replacement,major,"Apr 26, 2023",198944.96,2,NO,2.6,Semi-Urban
+PAT11485,Green Valley Hosp,Gallbladder Removal,major,"Apr 02, 2022",89519.85,11,Yes,2.2,urban
+PAT11157,City Care,Appendectomy,major,30-01-2023,249998.96,6,Yes,3.3,Urban
+PAT10261,CITY CARE,Knee Replacement,Minor,01-27-2024,153827.31,9,Yes,4.2,Urban
+PAT10817,City Care,Bypass Surgery,Minor,30-12-2023,75472.35,10,NO,1.3,urban
+PAT10104,CITY CARE,Knee Replacement,Minor,24-09-2025,133424.98,5,No,,Semi-Urban
+PAT10860,city care,Gallbladder Removal,Minor,06-06-2025,251867.81,1,yes,3.8,Semi-Urban
+PAT10906,city care,Gallbladder Removal,major,12-25-2023,221989.07,11,No,4.9,Urban
+PAT11367,Apollo Med,Appendectomy,Major,10-08-2023,202496.21,3,No,4.5,Semi-Urban
+PAT10626,Green Valley Hosp,Appendectomy,Major,11-18-2025,166827,ten,yes,5,urban
+PAT10726,City Care,Cataract,Major,11-07-2023,133355.83,9,NO,1.6,Semi-Urban
+PAT10035,Green Valley Hosp,Appendectomy,MINOR,08-27-2025,125625.05,13,Yes,2.2,Semi-Urban
+PAT10829,city care,Bypass Surgery,major,02-08-2024,,5,No,2.5,Semi-Urban
+PAT10910,city care,Appendectomy,Major,"Jan 28, 2025",143488.69,7,NO,2,Rural
+PAT11219,Apollo Med,Knee Replacement,Minor,09-11-2025,79417.01,1,No,4.8,Rural
+PAT10653,city care,Cataract,Minor,"Feb 01, 2022",270073.81,14,Yes,4.9,Urban
+PAT11282,Apollo Med,Cataract,major,"May 29, 2024",265891.3,9,Yes,4.1,Rural
+PAT10309,Green Valley Hosp,Appendectomy,Minor,04-05-2024,177527.56,3,Yes,3.9,Urban
+PAT10320,City Care,Knee Replacement,MINOR,25-08-2024,145775.88,2,yes,4.7,urban
+PAT11097,Apollo Med,Appendectomy,MINOR,"Apr 02, 2025",179188.94,8,NO,3.5,Urban
+PAT11292,Green Valley Hosp,Cataract,MINOR,01-07-2022,97601.08,1,Yes,3.3,urban
+PAT11484,Green Valley Hosp,Bypass Surgery,Major,19-09-2025,77124.19,6,NO,3.6,Semi-Urban
+PAT10617,Apollo Med,Cataract,Major,06-25-2023,175145.52,9,Yes,3.1,Rural
+PAT10679,Apollo Med,Bypass Surgery,MINOR,04-21-2024,164867.71,5,yes,2.9,Urban
+PAT11025,Green Valley Hosp,Appendectomy,Major,23-10-2024,144788.35,13,NO,1.6,Semi-Urban
+PAT10018,Apollo Med,Knee Replacement,Minor,16-05-2024,211450.06,6,Yes,3,Semi-Urban
+PAT10103,CITY CARE,Gallbladder Removal,MINOR,02-03-2022,124483.44,8,No,3.5,urban
+PAT11069,City Care,Appendectomy,MINOR,"May 06, 2024",257284.3,13,yes,2.1,Semi-Urban
+PAT11291,Green Valley Hosp,Knee Replacement,Major,09-22-2023,-270660.59,9,yes,3.8,urban
+PAT10257,CITY CARE,Bypass Surgery,MINOR,"Aug 10, 2024",256655.26,10,Yes,2.4,Urban
+PAT10332,CITY CARE,Gallbladder Removal,Major,"Jul 08, 2022",-23552.64,11,yes,3,urban
+PAT11162,city care,Bypass Surgery,Minor,19-09-2025,84868.32,2,Yes,3.6,urban
+PAT10203,city care,Gallbladder Removal,Minor,17-06-2025,229504.54,13,No,3.9,Rural
+PAT10825,Apollo Med,Cataract,MINOR,02-08-2022,82909.02,2,NO,5.8,urban
+PAT11468,Green Valley Hosp,Bypass Surgery,Major,"Mar 11, 2022",231600.89,6,yes,3.1,Urban
+PAT11103,CITY CARE,Appendectomy,major,05-22-2025,59677.17,12,NO,2.9,Rural
+PAT10147,Green Valley Hosp,Knee Replacement,Major,06-06-2025,164380.13,6,yes,1.2,Rural
+PAT10028,Green Valley Hosp,Bypass Surgery,Minor,"Mar 07, 2023",116219.15,5,NO,1.9,Urban
+PAT10120,City Care,Knee Replacement,Minor,27-06-2023,225302.84,5,yes,3.9,Semi-Urban
+PAT11414,CITY CARE,Appendectomy,Major,17-04-2023,89487.72,3,No,3.1,urban
+PAT10196,Apollo Med,Gallbladder Removal,Minor,12-09-2023,146853.65,9,No,4.5,urban
+PAT10785,City Care,Bypass Surgery,Major,"Aug 26, 2025",193943.06,8,yes,2.1,Rural
+PAT11181,Green Valley Hosp,Appendectomy,MINOR,17-08-2025,237043.6,14,Yes,3.6,urban
+PAT11008,Apollo Med,Cataract,Major,18-08-2022,-130253.74,6,NO,3.2,Urban
+PAT11463,Green Valley Hosp,Gallbladder Removal,major,"Sep 11, 2022",236175.54,1,Yes,1.9,Rural
+PAT11079,Apollo Med,Cataract,MINOR,"Oct 18, 2025",292970.22,7,yes,6.8,Rural
+PAT11058,Green Valley Hosp,Gallbladder Removal,Major,08-31-2023,77040.37,10,NO,2,Urban
+PAT11001,Apollo Med,Appendectomy,MINOR,"Jan 31, 2023",208499.9,9,Yes,2.1,Semi-Urban
+PAT11212,CITY CARE,Knee Replacement,Minor,16-09-2022,57199.22,9,NO,3.6,urban
+PAT11023,Green Valley Hosp,Bypass Surgery,Minor,21-10-2023,174027.21,10,yes,2.3,Rural
+PAT10421,City Care,Knee Replacement,Minor,29-06-2024,208044.2,8,Yes,4.7,Urban
+PAT10189,CITY CARE,Cataract,Major,04-15-2024,198052.8,3,No,3.8,Urban
+PAT11009,City Care,Appendectomy,major,03-09-2025,120772.67,2,NO,4.1,Semi-Urban
+PAT10156,city care,Gallbladder Removal,Major,02-02-2024,186226.55,9,Yes,1.3,Urban
+PAT10850,Green Valley Hosp,Appendectomy,Major,13-01-2022,233605.01,13,yes,2.7,Rural
+PAT11392,city care,Gallbladder Removal,MINOR,08-07-2022,115669.82,8,Yes,3.2,Semi-Urban
+PAT10328,Green Valley Hosp,Cataract,Minor,06-08-2025,89663.83,2,NO,2.8,Semi-Urban
+PAT11455,city care,Cataract,MINOR,10-04-2023,-147350.58,5,yes,1.6,Semi-Urban
+PAT11064,Green Valley Hosp,Bypass Surgery,major,17-10-2023,100201.68,13,Yes,1.7,Semi-Urban
+PAT10579,city care,Gallbladder Removal,major,13-10-2025,18509.13,8,Yes,4.3,Urban
+PAT11245,Apollo Med,Gallbladder Removal,Minor,05-05-2022,207206.88,10,No,5.2,Semi-Urban
+PAT10738,Apollo Med,Knee Replacement,Minor,05-23-2025,168385.45,2,yes,2.8,Urban
+PAT10945,Apollo Med,Bypass Surgery,Minor,12-11-2023,209533.24,3,yes,1.8,Rural
+PAT11125,city care,Knee Replacement,major,27-05-2025,145088.55,11,No,2.6,Semi-Urban
+PAT10210,City Care,Gallbladder Removal,MINOR,09-29-2025,103991.49,1,NO,3.6,Semi-Urban
+PAT10256,City Care,Knee Replacement,Major,"Jan 03, 2023",197094.84,6,No,3.4,Urban
+PAT10304,Green Valley Hosp,Bypass Surgery,MINOR,07-16-2025,153980.58,7,NO,2.4,urban
+PAT11474,CITY CARE,Appendectomy,major,03-12-2024,168314.55,10,Yes,1.3,Rural
+PAT10182,CITY CARE,Bypass Surgery,major,11-07-2023,107986.15,3,yes,4.5,Semi-Urban
+PAT11144,City Care,Bypass Surgery,MINOR,18-08-2022,,4,NO,1.7,Semi-Urban
+PAT10437,Green Valley Hosp,Appendectomy,major,"Aug 02, 2024",198783.24,5,No,2.2,Urban
+PAT10308,CITY CARE,Knee Replacement,MINOR,30-01-2024,183126.96,12,Yes,1.4,Semi-Urban
+PAT10319,CITY CARE,Bypass Surgery,Major,04-08-2024,30409.87,ten,No,1.1,Urban
+PAT10450,Green Valley Hosp,Appendectomy,MINOR,23-04-2023,194290.11,4,yes,3.5,Urban
+PAT10637,Apollo Med,Knee Replacement,MINOR,04-05-2025,258810.29,12,Yes,7.9,Urban
+PAT11476,City Care,Bypass Surgery,major,01-29-2024,112639.64,5,No,3.8,Semi-Urban
+PAT11251,CITY CARE,Bypass Surgery,MINOR,17-09-2022,,3,NO,3.2,Rural
+PAT11301,city care,Cataract,major,06-06-2022,245726.66,1,NO,3.6,Urban
+PAT11370,city care,Bypass Surgery,Major,20-09-2022,167704.32,11,Yes,3.2,Urban
+PAT10013,Green Valley Hosp,Cataract,major,21-11-2024,305495.83,5,NO,3.7,Urban
+PAT11234,Green Valley Hosp,Knee Replacement,Major,12-31-2024,208774,ten,No,4.1,Rural
+PAT11216,Apollo Med,Gallbladder Removal,major,"Mar 10, 2022",218289.4,13,NO,2.4,urban
+PAT10586,CITY CARE,Gallbladder Removal,Major,07-11-2025,173972.89,1,Yes,4,Semi-Urban
+PAT10525,City Care,Gallbladder Removal,major,03-31-2024,98269.6,12,No,2,Semi-Urban
+PAT10546,city care,Bypass Surgery,Major,29-08-2023,159174.65,11,NO,4,Semi-Urban
+PAT11166,City Care,Cataract,major,17-05-2025,273362.68,1,yes,4.5,Semi-Urban
+PAT10962,CITY CARE,Knee Replacement,major,14-06-2023,184956.5,11,No,4.6,Rural
+PAT10584,Green Valley Hosp,Bypass Surgery,major,31-05-2024,194301.97,1,NO,4.6,Semi-Urban
+PAT10489,Apollo Med,Bypass Surgery,major,01-11-2022,195133.61,5,yes,3,Rural
+PAT10012,CITY CARE,Gallbladder Removal,Minor,08-04-2024,159457.73,14,Yes,5.4,urban
+PAT10958,CITY CARE,Cataract,major,04-12-2022,94810.16,14,NO,4.1,Rural
+PAT11004,city care,Appendectomy,Minor,"Oct 07, 2024",142651.55,7,Yes,3.3,Rural
+PAT10327,City Care,Gallbladder Removal,Minor,"Nov 21, 2025",105094.91,10,yes,2.5,Urban
+PAT11289,City Care,Gallbladder Removal,major,05-01-2025,24196.39,5,yes,4.3,Semi-Urban
+PAT10452,CITY CARE,Appendectomy,Major,"Apr 07, 2023",143955.54,8,NO,3.8,Semi-Urban
+PAT11193,Apollo Med,Appendectomy,Major,10-20-2022,,7,No,3.4,urban
+PAT11186,Green Valley Hosp,Gallbladder Removal,major,10-01-2025,219436.44,12,NO,2.5,Semi-Urban
+PAT10260,Green Valley Hosp,Appendectomy,major,"Jul 28, 2024",55943.28,7,No,3.6,Semi-Urban
+PAT10953,CITY CARE,Cataract,MINOR,20-04-2023,70750.22,7,NO,1.8,Urban
+PAT10129,Apollo Med,Bypass Surgery,Major,12-04-2025,139884.99,13,No,2.4,urban
+PAT10167,City Care,Bypass Surgery,Major,01-10-2025,94416.14,6,Yes,1.2,Rural
+PAT10474,city care,Knee Replacement,Minor,"Feb 05, 2022",,2,NO,1.4,Urban
+PAT11149,city care,Knee Replacement,Minor,29-09-2024,,9,NO,4.2,Rural
+PAT10980,Green Valley Hosp,Bypass Surgery,Minor,"Jan 06, 2022",219147.92,3,No,2.9,Urban
+PAT11127,City Care,Knee Replacement,MINOR,"Oct 16, 2024",43153.68,2,Yes,4.2,urban
+PAT10944,city care,Bypass Surgery,major,14-03-2025,132382.09,11,yes,4.1,Urban
+PAT11356,City Care,Gallbladder Removal,Major,30-11-2024,217052.75,ten,NO,3.1,urban
+PAT10136,CITY CARE,Gallbladder Removal,major,01-24-2025,-174312.44,10,yes,2.9,urban
+PAT10841,Apollo Med,Appendectomy,Minor,01-08-2023,8445.76,13,Yes,2.7,Rural
+PAT10644,Apollo Med,Knee Replacement,Major,14-11-2024,90973.87,13,Yes,2.2,Semi-Urban
+PAT10318,Green Valley Hosp,Gallbladder Removal,Minor,"Sep 09, 2025",34323.23,7,No,4.6,Rural
+PAT10336,CITY CARE,Appendectomy,Minor,"Feb 17, 2025",155982.57,11,yes,2.9,Urban
+PAT10777,city care,Knee Replacement,MINOR,"Aug 11, 2024",35160.31,2,No,2.7,Rural
+PAT11319,City Care,Cataract,major,23-12-2022,25306.12,11,yes,3.1,urban
+PAT10316,city care,Appendectomy,Major,"Mar 08, 2025",-43986.91,11,No,2.4,Semi-Urban
+PAT10310,Apollo Med,Knee Replacement,major,13-03-2025,165940.75,12,NO,3,urban
+PAT10385,Green Valley Hosp,Cataract,Minor,26-03-2022,109813.5,10,Yes,1.7,Rural
+PAT10603,city care,Bypass Surgery,Minor,"Sep 11, 2023",69163.58,4,yes,2.4,Semi-Urban
+PAT10226,CITY CARE,Gallbladder Removal,Major,06-11-2022,284070.4,ten,Yes,4.2,urban
+PAT11264,Green Valley Hosp,Appendectomy,MINOR,13-10-2025,233201.35,2,Yes,2.2,urban
+PAT10712,city care,Appendectomy,major,"Mar 13, 2024",96960.76,1,NO,3.7,Semi-Urban
+PAT10036,Green Valley Hosp,Gallbladder Removal,Major,05-20-2023,169421.28,13,NO,2.3,Urban
+PAT10511,CITY CARE,Bypass Surgery,MINOR,"Mar 09, 2025",50635.24,3,No,1.7,Rural
+PAT11269,Green Valley Hosp,Knee Replacement,Major,08-06-2023,174838.12,12,No,3.6,Semi-Urban
+PAT10343,City Care,Knee Replacement,Minor,28-10-2022,255621.47,12,Yes,3.2,Semi-Urban
+PAT11342,CITY CARE,Cataract,Minor,02-24-2022,14083.43,12,Yes,4.2,urban
+PAT10786,City Care,Cataract,Minor,11-03-2025,35409.4,11,Yes,2.7,Urban
+PAT11262,Apollo Med,Cataract,Major,06-10-2025,211988.83,1,NO,2.3,urban
+PAT10738,Apollo Med,Knee Replacement,Minor,05-23-2025,168385.45,2,yes,2.8,Urban
+PAT11429,City Care,Bypass Surgery,Minor,10-06-2022,213387.45,11,No,3.1,Semi-Urban
+PAT10654,City Care,Appendectomy,major,19-09-2025,229480.93,1,No,3.8,urban
+PAT10547,City Care,Gallbladder Removal,Major,02-04-2023,,1,Yes,5.3,Semi-Urban
+PAT11207,CITY CARE,Appendectomy,Major,07-02-2022,143584,5,yes,4.9,Urban
+PAT10556,CITY CARE,Appendectomy,major,21-01-2022,254459.79,5,No,3.7,Rural
+PAT10408,Apollo Med,Appendectomy,major,07-10-2023,-85160.9,3,No,1.3,Urban
+PAT10870,Green Valley Hosp,Cataract,MINOR,13-09-2022,90472.15,4,yes,1.4,Rural
+PAT11306,Apollo Med,Bypass Surgery,Minor,06-08-2023,5281.63,11,No,3.2,Semi-Urban
+PAT10605,Apollo Med,Appendectomy,Minor,08-11-2024,148135.09,9,Yes,1.8,Rural
+PAT10155,CITY CARE,Appendectomy,Major,"Aug 02, 2023",7546.2,8,yes,2.6,Rural
+PAT10564,City Care,Gallbladder Removal,MINOR,08-29-2024,241654.74,11,yes,2,urban
+PAT11078,CITY CARE,Cataract,major,06-07-2024,105044.04,1,yes,2.6,Semi-Urban
+PAT11180,city care,Appendectomy,Minor,10-20-2024,182995.42,10,Yes,4.8,Urban
+PAT10249,city care,Knee Replacement,Major,13-05-2023,167311.73,5,Yes,3.7,Urban
+PAT10775,CITY CARE,Knee Replacement,major,08-07-2025,273116.36,10,yes,5.1,Semi-Urban
+PAT10972,City Care,Bypass Surgery,Major,11-14-2025,107355.39,13,yes,2.5,Urban
+PAT11341,City Care,Gallbladder Removal,Major,09-18-2022,63204.22,6,yes,3.8,Rural
+PAT10996,city care,Gallbladder Removal,major,01-05-2025,265420.73,8,No,1.4,urban
+PAT11371,city care,Gallbladder Removal,Major,11-03-2022,86939.29,11,No,5.2,urban
+PAT11236,Apollo Med,Bypass Surgery,MINOR,27-01-2022,189527.55,7,yes,3,Rural
+PAT10334,Green Valley Hosp,Gallbladder Removal,Minor,13-12-2025,42295.02,1,Yes,3.4,Rural
+PAT10155,CITY CARE,Appendectomy,Major,"Aug 02, 2023",7546.2,8,yes,2.6,Rural
+PAT11062,Apollo Med,Knee Replacement,MINOR,27-03-2024,-278926.68,10,yes,3.8,urban
+PAT10875,CITY CARE,Bypass Surgery,MINOR,05-22-2023,237673.74,7,Yes,1.3,Semi-Urban
+PAT11411,Green Valley Hosp,Gallbladder Removal,MINOR,23-04-2025,150740,1,No,4.6,urban
+PAT10440,CITY CARE,Gallbladder Removal,Minor,"Jul 28, 2023",113714.47,9,yes,4,urban
+PAT11485,Green Valley Hosp,Gallbladder Removal,major,"Apr 02, 2022",89519.85,11,Yes,2.2,urban
+PAT10252,Green Valley Hosp,Cataract,Minor,24-04-2024,304386.59,9,Yes,4,Semi-Urban
+PAT10348,CITY CARE,Knee Replacement,Minor,"Jul 06, 2025",-45683.67,14,Yes,,Urban
+PAT11385,city care,Knee Replacement,Major,09-18-2024,150686.2,5,NO,2.8,Semi-Urban
+PAT11042,city care,Gallbladder Removal,Major,17-03-2023,157474.3,3,Yes,2,Urban
+PAT10632,CITY CARE,Gallbladder Removal,Major,04-03-2022,102343.15,1,No,3.6,Rural
+PAT10394,City Care,Knee Replacement,major,27-05-2025,165967.05,9,NO,4.3,urban
+PAT10902,Apollo Med,Gallbladder Removal,MINOR,19-04-2024,186928.43,14,yes,4,urban
+PAT10666,City Care,Bypass Surgery,MINOR,"May 08, 2025",175864.93,2,Yes,2.9,Semi-Urban
+PAT10710,City Care,Knee Replacement,MINOR,15-12-2022,,4,Yes,4.3,urban
+PAT11141,Apollo Med,Gallbladder Removal,Minor,04-10-2024,164040.82,1,No,5,Rural
+PAT11215,City Care,Gallbladder Removal,major,25-12-2023,235288.34,10,Yes,4,Rural
+PAT10069,city care,Knee Replacement,major,03-19-2025,192016.9,6,No,2.2,Urban
+PAT10131,CITY CARE,Gallbladder Removal,Major,16-06-2022,193261.92,9,NO,1.5,urban
+PAT11265,CITY CARE,Knee Replacement,MINOR,27-05-2024,-115372.24,1,No,6.1,Urban
+PAT10204,City Care,Gallbladder Removal,Minor,31-01-2023,194071.51,1,Yes,2.6,Urban
+PAT11471,CITY CARE,Knee Replacement,Major,"Oct 06, 2022",128924.93,3,NO,1.9,Urban
+PAT11303,City Care,Cataract,Major,"Feb 19, 2023",-166114.03,9,No,3.6,Rural
+PAT11151,city care,Knee Replacement,Minor,10-03-2023,119037.92,3,yes,4.4,urban
+PAT11143,city care,Cataract,MINOR,16-05-2024,200388.83,12,yes,2.3,Urban
+PAT10450,Green Valley Hosp,Appendectomy,MINOR,23-04-2023,194290.11,4,yes,3.5,Urban
+PAT10623,city care,Cataract,Minor,13-09-2022,70848.51,4,No,4.1,urban
+PAT10733,CITY CARE,Gallbladder Removal,Major,06-01-2022,208348.48,3,No,4.1,urban
+PAT10949,city care,Cataract,MINOR,14-01-2025,154475.07,14,NO,3.5,urban
+PAT10746,city care,Cataract,Minor,17-08-2025,97115.52,6,No,3.4,urban
+PAT10150,Apollo Med,Appendectomy,MINOR,09-03-2022,170580.6,ten,No,4.5,Semi-Urban
+PAT11014,Apollo Med,Cataract,Minor,10-20-2024,124387.13,5,NO,3.5,Rural
+PAT10351,city care,Gallbladder Removal,Major,26-12-2024,,2,yes,2.6,urban
+PAT10076,City Care,Knee Replacement,Major,03-28-2025,191865.64,2,yes,3.5,Semi-Urban
+PAT10700,city care,Appendectomy,MINOR,05-08-2025,118349.55,9,No,3.1,Rural
+PAT10988,City Care,Gallbladder Removal,Minor,04-02-2024,69397.54,12,No,4,urban
+PAT11340,CITY CARE,Gallbladder Removal,Major,11-09-2022,119568.67,13,Yes,1.8,Semi-Urban
+PAT10597,City Care,Cataract,Minor,"Dec 23, 2022",50666.9,ten,NO,3.6,Rural
+PAT11492,CITY CARE,Knee Replacement,MINOR,03-25-2022,21959.37,2,NO,5.4,Rural
+PAT10218,city care,Appendectomy,major,02-21-2025,373310.99,3,yes,2.8,Semi-Urban
+PAT10169,CITY CARE,Knee Replacement,Minor,"Jul 19, 2023",5586.58,5,yes,1.5,Semi-Urban
+PAT10674,city care,Cataract,major,19-04-2023,-151365.93,8,NO,1.4,Semi-Urban
+PAT11431,city care,Knee Replacement,Minor,"Jan 21, 2023",210679.79,5,Yes,4.3,Semi-Urban
+PAT10839,City Care,Gallbladder Removal,Major,08-03-2024,105294.15,1,Yes,4.7,Semi-Urban
+PAT11255,City Care,Cataract,Major,05-20-2023,,13,yes,,urban
+PAT10185,City Care,Appendectomy,major,18-07-2024,271613.32,10,yes,3.9,Semi-Urban
+PAT10805,CITY CARE,Bypass Surgery,MINOR,"Oct 14, 2023",110260.52,6,No,4.7,Urban
+PAT10065,Apollo Med,Gallbladder Removal,Minor,01-16-2025,281828.8,3,NO,3.8,Semi-Urban
+PAT11067,Green Valley Hosp,Gallbladder Removal,MINOR,08-30-2024,205722.68,10,Yes,2.5,Urban
+PAT10115,City Care,Knee Replacement,MINOR,01-01-2022,205929.09,11,yes,2.1,urban
+PAT11099,Green Valley Hosp,Knee Replacement,major,05-10-2025,23773.78,6,No,4,Semi-Urban
+PAT10161,Apollo Med,Cataract,Minor,15-01-2023,223490.06,13,No,1.5,urban
+PAT10427,city care,Gallbladder Removal,Minor,01-09-2023,-43263.28,6,Yes,4.7,urban
+PAT10615,City Care,Appendectomy,major,05-02-2022,110473.54,14,Yes,1.7,Urban
+PAT11491,City Care,Cataract,major,09-01-2022,,3,yes,3.1,Rural
+PAT10696,city care,Gallbladder Removal,major,05-01-2024,76466.55,1,yes,1.2,Rural
+PAT11411,Green Valley Hosp,Gallbladder Removal,MINOR,23-04-2025,150740,1,No,4.6,urban
+PAT10820,Green Valley Hosp,Cataract,MINOR,24-03-2024,159046.42,14,yes,1.1,Urban
+PAT10221,City Care,Gallbladder Removal,MINOR,26-10-2022,216106.31,9,No,1.9,Semi-Urban
+PAT10171,Apollo Med,Knee Replacement,major,"Dec 01, 2025",169522.16,12,No,2.1,Rural
+PAT10048,City Care,Cataract,Minor,07-01-2023,36661.83,6,NO,6.6,urban
+PAT10793,City Care,Cataract,Major,01-01-2022,35325.74,6,Yes,4.1,Rural
+PAT10512,CITY CARE,Gallbladder Removal,Major,"Jul 17, 2025",119492.88,2,yes,1.4,Urban
+PAT10599,City Care,Bypass Surgery,Minor,20-07-2022,23976.92,7,No,4.6,Semi-Urban
+PAT10554,Apollo Med,Bypass Surgery,Major,15-11-2025,325911.19,3,yes,1.5,Rural
+PAT11019,CITY CARE,Cataract,MINOR,"Nov 17, 2023",151168.15,1,yes,,Urban
+PAT11417,city care,Gallbladder Removal,MINOR,18-11-2025,88114.11,11,yes,2.2,Urban
+PAT10737,city care,Cataract,MINOR,03-11-2025,41837.86,13,yes,4.5,Rural
+PAT10276,Apollo Med,Appendectomy,Minor,28-04-2023,245353.36,10,yes,3.2,Semi-Urban
+PAT10458,Green Valley Hosp,Appendectomy,major,27-08-2024,195182.29,2,NO,4.5,urban
+PAT10840,CITY CARE,Gallbladder Removal,major,15-07-2024,222140.86,13,NO,4.5,Semi-Urban
+PAT10646,Green Valley Hosp,Appendectomy,Major,"Apr 13, 2022",146948.26,3,yes,3.8,urban
+PAT10909,City Care,Cataract,Major,"Apr 27, 2024",257128.41,14,No,4.9,Urban
+PAT11190,City Care,Cataract,Major,"Sep 14, 2025",178246.95,1,yes,8,Semi-Urban
+PAT10748,city care,Bypass Surgery,Major,"Feb 13, 2022",,7,NO,3.9,urban
+PAT10521,city care,Appendectomy,Minor,04-24-2024,193319.39,6,NO,,urban
+PAT11276,city care,Bypass Surgery,Major,20-08-2025,37137.31,14,Yes,3.2,urban
+PAT10602,City Care,Cataract,Major,07-09-2024,240823.02,11,Yes,2,urban
+PAT10210,City Care,Gallbladder Removal,MINOR,09-29-2025,103991.49,1,NO,3.6,Semi-Urban
+PAT10453,Apollo Med,Bypass Surgery,Minor,"Mar 22, 2023",205931.93,7,Yes,3.1,Rural
+PAT11177,Green Valley Hosp,Appendectomy,major,"May 23, 2022",162619.34,9,Yes,,urban
+PAT10297,Apollo Med,Knee Replacement,Major,17-01-2024,-174479.82,8,yes,4.6,urban
+PAT10717,Green Valley Hosp,Knee Replacement,major,"Mar 17, 2022",8543.66,11,yes,7.6,Rural
+PAT10550,Apollo Med,Knee Replacement,Minor,08-18-2022,126053.54,2,Yes,3.6,Semi-Urban
+PAT10119,Apollo Med,Knee Replacement,major,14-10-2022,124303.69,8,No,3.4,Semi-Urban
+PAT10558,city care,Knee Replacement,Major,"Oct 26, 2025",225676.57,10,Yes,1.6,urban
+PAT11066,CITY CARE,Appendectomy,Major,04-02-2022,,6,yes,1.1,Rural
+PAT10902,Apollo Med,Gallbladder Removal,MINOR,19-04-2024,186928.43,14,yes,4,urban
+PAT11450,Apollo Med,Bypass Surgery,Minor,29-08-2024,114765.48,1,yes,2.7,Rural
+PAT11070,CITY CARE,Cataract,major,"Sep 18, 2022",168621.9,13,No,2.9,Rural
+PAT11022,City Care,Appendectomy,Minor,03-11-2025,246358.43,14,Yes,3.6,Urban
+PAT11402,Apollo Med,Bypass Surgery,major,21-03-2023,115069.2,13,Yes,4.5,Rural
+PAT11077,city care,Cataract,major,10-01-2024,160333.34,4,Yes,4.1,Semi-Urban
+PAT10524,city care,Appendectomy,Minor,07-07-2024,134692.46,8,NO,3.3,Rural
+PAT10797,city care,Appendectomy,Major,21-03-2022,196689.63,11,No,6.5,Urban
+PAT10429,Apollo Med,Knee Replacement,Major,26-09-2025,132020.71,14,Yes,1.9,Semi-Urban
+PAT10647,Apollo Med,Appendectomy,MINOR,11-29-2023,203492.02,4,Yes,2.1,urban
+PAT10161,Apollo Med,Cataract,Minor,15-01-2023,223490.06,13,No,1.5,urban
+PAT10934,Apollo Med,Bypass Surgery,MINOR,15-12-2025,222815.38,13,Yes,1.7,urban
+PAT10742,Apollo Med,Cataract,Major,06-09-2025,130771.61,3,Yes,2.2,Urban
+PAT10683,Apollo Med,Cataract,major,05-02-2025,67623.99,13,Yes,2.3,Semi-Urban
+PAT10932,city care,Knee Replacement,major,"Mar 28, 2024",204306.23,14,Yes,2.8,Rural
+PAT10406,Green Valley Hosp,Gallbladder Removal,major,25-10-2023,106848.79,9,yes,2.1,Urban
+PAT10734,city care,Knee Replacement,Major,22-01-2023,232507.2,12,NO,2.6,urban
+PAT10721,City Care,Bypass Surgery,Minor,19-08-2025,257340.76,9,yes,1,Semi-Urban
+PAT10132,city care,Bypass Surgery,Minor,"Jul 13, 2025",64693.16,7,NO,3,Semi-Urban
+PAT10995,CITY CARE,Cataract,Minor,20-06-2022,23274.97,12,No,2.2,Semi-Urban
+PAT10680,City Care,Cataract,Major,06-03-2022,119826.53,ten,yes,2.3,Urban
+PAT10483,City Care,Cataract,Minor,02-12-2023,135155.88,11,NO,4.2,Urban
+PAT10927,city care,Cataract,MINOR,"Mar 06, 2023",159219.16,10,yes,4.9,Semi-Urban
+PAT11351,Green Valley Hosp,Knee Replacement,Minor,19-12-2023,64006.83,14,No,2.2,Semi-Urban
+PAT10314,Apollo Med,Bypass Surgery,MINOR,04-08-2022,160517.48,5,NO,2.3,Rural
+PAT11190,City Care,Cataract,Major,"Sep 14, 2025",178246.95,1,yes,8,Semi-Urban
+PAT10116,CITY CARE,Cataract,Minor,05-21-2022,11526.41,ten,NO,7.2,Rural
+PAT10698,CITY CARE,Bypass Surgery,major,"Jan 22, 2025",115543.13,12,Yes,7.1,Urban
+PAT11304,City Care,Appendectomy,Major,06-20-2022,234813.89,10,NO,5,Semi-Urban
+PAT11455,city care,Cataract,MINOR,10-04-2023,-147350.58,5,yes,1.6,Semi-Urban
+PAT11188,city care,Bypass Surgery,major,07-01-2023,-105822.85,3,Yes,2.6,Semi-Urban
+PAT11055,Green Valley Hosp,Knee Replacement,major,03-12-2023,68799.44,4,Yes,4.8,Rural
+PAT11076,CITY CARE,Appendectomy,major,06-29-2023,78458.86,10,NO,1.2,Urban
+PAT10847,City Care,Bypass Surgery,major,12-15-2022,230953.01,6,yes,2.4,urban
+PAT10582,CITY CARE,Knee Replacement,major,"Mar 15, 2022",185512.36,4,No,4.9,Urban
+PAT10172,Apollo Med,Bypass Surgery,major,15-04-2022,248199.45,10,yes,1.9,Rural
+PAT10779,city care,Cataract,Major,"Jun 02, 2022",178043.62,7,NO,3.6,Semi-Urban
+PAT10275,CITY CARE,Knee Replacement,Major,19-01-2023,192750.29,13,Yes,6.6,Urban
+PAT11167,city care,Gallbladder Removal,major,"Aug 19, 2022",120323.1,2,yes,2.6,Urban
+PAT11114,Green Valley Hosp,Appendectomy,Minor,"Jan 18, 2024",124711.15,4,Yes,2.3,Rural
+PAT10767,CITY CARE,Gallbladder Removal,MINOR,"Apr 13, 2025",70503.88,4,yes,2,Semi-Urban
+PAT10749,CITY CARE,Knee Replacement,major,08-21-2022,63924.91,7,Yes,1.3,Urban
+PAT11221,City Care,Appendectomy,major,10-12-2023,-118965.15,8,NO,2.3,Urban
+PAT11163,Apollo Med,Cataract,MINOR,23-06-2025,20517.4,10,yes,2.4,Urban
+PAT10684,City Care,Cataract,Major,23-11-2023,,8,No,1.5,Rural
+PAT10188,city care,Cataract,Minor,23-03-2024,147690.49,1,yes,1.2,Urban
+PAT11184,Green Valley Hosp,Appendectomy,Minor,15-12-2023,101321.95,4,yes,4.6,Urban
+PAT10457,Green Valley Hosp,Gallbladder Removal,Minor,02-07-2022,177931.72,ten,NO,3.9,Rural
+PAT10282,Green Valley Hosp,Bypass Surgery,Minor,21-02-2023,173827.36,3,NO,1.3,Urban
+PAT11056,City Care,Bypass Surgery,Minor,05-09-2022,183610.1,2,Yes,1.2,Semi-Urban
+PAT10307,Green Valley Hosp,Knee Replacement,Minor,"Jul 20, 2022",161963.64,11,No,4.8,Urban
+PAT11465,CITY CARE,Bypass Surgery,Minor,02-19-2022,243769.83,9,No,1.5,urban
+PAT10725,city care,Knee Replacement,major,"Jun 24, 2025",90354.41,1,No,3.2,urban
+PAT10084,city care,Cataract,Major,17-09-2022,142383.8,12,No,1.4,Semi-Urban
+PAT11472,Apollo Med,Gallbladder Removal,Minor,11-08-2023,97396.82,10,NO,2.3,urban
+PAT11225,city care,Appendectomy,Minor,28-08-2024,108293.93,4,No,2.8,Semi-Urban
+PAT11119,Apollo Med,Bypass Surgery,Major,30-10-2022,143897.53,6,yes,4.8,Rural
+PAT10960,Green Valley Hosp,Appendectomy,Major,09-05-2022,140633.92,12,Yes,3.5,urban
+PAT10141,City Care,Knee Replacement,Major,"Mar 14, 2023",137937.69,10,yes,3.4,Rural
+PAT11035,city care,Cataract,major,18-11-2023,97246.8,3,NO,3.1,urban
+PAT10246,CITY CARE,Bypass Surgery,Major,19-02-2023,113006.11,1,yes,3.3,urban
+PAT10142,city care,Gallbladder Removal,Minor,08-01-2023,109172.57,13,NO,2.3,Rural
+PAT10535,city care,Appendectomy,MINOR,"Mar 13, 2024",196067.87,9,Yes,4,Urban
+PAT10627,CITY CARE,Appendectomy,MINOR,28-09-2023,114529.8,3,No,4.6,urban
+PAT11354,city care,Knee Replacement,MINOR,03-17-2023,169045.56,12,yes,1.7,Urban
+PAT11413,Green Valley Hosp,Appendectomy,MINOR,04-07-2025,271532.8,8,Yes,7.8,Rural
+PAT11243,Green Valley Hosp,Bypass Surgery,MINOR,12-18-2024,128516.28,8,Yes,1.5,urban
+PAT10670,CITY CARE,Appendectomy,MINOR,11-06-2022,151369.27,13,yes,1.3,Rural
+PAT11350,Apollo Med,Cataract,MINOR,14-02-2025,185575.95,4,Yes,2.3,urban
+PAT10314,Apollo Med,Bypass Surgery,MINOR,04-08-2022,160517.48,5,NO,2.3,Rural
+PAT11195,city care,Appendectomy,major,10-06-2024,210955.19,3,yes,1.1,urban
+PAT10431,City Care,Gallbladder Removal,major,06-07-2024,263683.42,4,Yes,1.5,Urban
+PAT10410,city care,Cataract,major,19-04-2024,151844.18,2,No,5,Semi-Urban
+PAT10984,Green Valley Hosp,Gallbladder Removal,Major,28-04-2025,58696.33,ten,No,3.1,Semi-Urban
+PAT10097,city care,Appendectomy,Major,25-02-2024,205336.96,6,NO,4.5,Rural
+PAT11286,city care,Bypass Surgery,Major,04-26-2025,,5,Yes,1,urban
+PAT10302,City Care,Appendectomy,Major,06-26-2025,131074.74,1,yes,2.5,Urban
+PAT11235,city care,Knee Replacement,Major,04-30-2025,,6,yes,3.6,Urban
+PAT11403,Green Valley Hosp,Appendectomy,Minor,17-04-2022,,12,yes,1.8,Urban
+PAT10714,city care,Bypass Surgery,MINOR,29-08-2025,216952.37,4,NO,1.1,Urban
+PAT10043,City Care,Cataract,MINOR,10-11-2024,172420.82,11,yes,1.6,Semi-Urban
+PAT10098,CITY CARE,Appendectomy,MINOR,24-04-2025,197525.62,11,NO,5,Urban
+PAT11027,City Care,Bypass Surgery,major,28-02-2025,68964.03,10,No,,Semi-Urban
+PAT10086,CITY CARE,Appendectomy,Minor,08-07-2025,22566.87,10,Yes,,urban
+PAT10466,CITY CARE,Gallbladder Removal,Major,09-30-2025,89871.99,10,NO,1.8,urban
+PAT10384,CITY CARE,Appendectomy,Major,09-12-2024,157314.26,14,No,1.6,Rural
+PAT10657,Apollo Med,Appendectomy,major,08-29-2022,,14,NO,3.9,Rural
+PAT10356,city care,Knee Replacement,Major,06-07-2023,158285.44,10,No,1.6,urban
+PAT10154,city care,Cataract,MINOR,"Feb 15, 2022",164997.39,10,No,4.6,Semi-Urban
+PAT10250,City Care,Knee Replacement,Minor,20-05-2024,68435.11,3,Yes,4.9,Rural
+PAT10598,Green Valley Hosp,Bypass Surgery,Major,"Dec 04, 2024",198866.96,14,NO,3.1,Urban
+PAT10381,Apollo Med,Appendectomy,major,"Feb 02, 2022",-136925.13,4,yes,4.1,urban
+PAT11113,City Care,Appendectomy,Major,"Oct 31, 2023",78588.05,2,NO,1.4,Rural
+PAT11031,CITY CARE,Bypass Surgery,Minor,15-10-2023,142232.55,11,No,4.3,Rural
+PAT11075,Green Valley Hosp,Appendectomy,Major,10-11-2024,71616.99,8,NO,,Urban
+PAT10668,CITY CARE,Appendectomy,Major,15-07-2023,8705.23,ten,Yes,3,urban
+PAT11171,city care,Knee Replacement,major,17-03-2023,198681.32,3,yes,2.8,Urban
+PAT10887,city care,Gallbladder Removal,Minor,03-18-2024,114503.13,4,Yes,,urban
+PAT10918,City Care,Cataract,major,17-12-2022,,7,yes,2.6,urban
+PAT11416,City Care,Bypass Surgery,Major,03-27-2024,145992.09,7,Yes,3.4,Rural
+PAT10784,city care,Gallbladder Removal,Major,04-07-2024,214017.67,3,Yes,4.5,Rural
+PAT10990,city care,Bypass Surgery,Major,12-30-2022,197882.42,6,No,,Rural
+PAT10522,city care,Appendectomy,Minor,01-09-2024,117880.33,1,No,1.4,Urban
+PAT10266,city care,Knee Replacement,MINOR,04-03-2023,152724.08,12,NO,4.7,Urban
+PAT10138,CITY CARE,Knee Replacement,Major,"Dec 26, 2023",138370.92,8,Yes,3.3,Urban
+PAT11118,Apollo Med,Cataract,Minor,21-12-2023,,14,NO,1.7,Rural
+PAT11499,City Care,Appendectomy,major,10-04-2023,188916.14,2,No,1.8,Semi-Urban
+PAT10969,CITY CARE,Appendectomy,major,20-04-2022,255637.75,9,Yes,2.1,urban
+PAT10824,city care,Cataract,Minor,01-25-2024,212498.37,13,No,4.6,Rural
+PAT10842,CITY CARE,Bypass Surgery,Major,17-01-2024,236209.7,12,Yes,2.8,urban
+PAT10045,city care,Knee Replacement,Minor,"Feb 16, 2024",172299.27,6,yes,1.8,Rural
+PAT11299,Apollo Med,Appendectomy,MINOR,"Feb 27, 2023",179959.06,1,yes,3.1,urban
+PAT10502,CITY CARE,Appendectomy,Major,12-24-2022,198004.36,1,yes,2.9,Urban
+PAT10585,CITY CARE,Cataract,major,26-01-2023,-22755.33,4,yes,1.9,Rural
+PAT10258,CITY CARE,Gallbladder Removal,major,29-07-2025,,5,No,4.7,Semi-Urban
+PAT11487,Apollo Med,Gallbladder Removal,Minor,19-05-2023,133141.86,6,No,2.7,urban
+PAT10831,City Care,Gallbladder Removal,Major,"Apr 22, 2022",70415.16,4,yes,4.8,urban
+PAT10152,Green Valley Hosp,Knee Replacement,Major,10-02-2025,117886.85,4,NO,1.4,Semi-Urban
+PAT10891,City Care,Cataract,Major,24-07-2024,103502.93,8,Yes,4.2,urban
+PAT10110,Green Valley Hosp,Knee Replacement,major,"Aug 30, 2023",168872.76,10,NO,3.1,Semi-Urban
+PAT11338,CITY CARE,Cataract,Major,10-28-2023,104693.72,12,Yes,4.1,Semi-Urban
+PAT11208,Apollo Med,Appendectomy,MINOR,04-09-2024,-244423.48,10,No,1.4,Urban
+PAT10822,CITY CARE,Cataract,major,"Apr 08, 2025",-33052.08,ten,Yes,4.9,Semi-Urban
+PAT10678,city care,Gallbladder Removal,MINOR,26-11-2023,156112.04,2,NO,4,urban
+PAT11383,city care,Gallbladder Removal,Minor,24-12-2024,291506.09,14,No,3.7,urban
+PAT10157,Apollo Med,Knee Replacement,Minor,18-12-2022,163218.47,3,NO,1.1,Semi-Urban
+PAT10689,City Care,Gallbladder Removal,Minor,14-12-2025,-9880.5,11,yes,3.4,urban
+PAT10472,City Care,Gallbladder Removal,MINOR,09-20-2024,-69150.64,10,NO,3.8,Semi-Urban
+PAT11376,city care,Cataract,major,"Aug 27, 2023",230552.77,ten,No,3.7,urban
+PAT10163,City Care,Appendectomy,major,27-07-2025,60504.35,12,No,2.4,urban
+PAT10392,city care,Bypass Surgery,MINOR,05-12-2023,191867.41,8,Yes,4.8,Semi-Urban
+PAT11426,CITY CARE,Bypass Surgery,MINOR,19-10-2024,164104.03,1,No,1.5,Semi-Urban
+PAT10270,Green Valley Hosp,Cataract,major,22-03-2023,197984.18,12,Yes,,Rural
+PAT11458,Green Valley Hosp,Bypass Surgery,MINOR,16-01-2022,191274.13,3,Yes,2.3,Rural
+PAT10963,city care,Bypass Surgery,major,"Oct 01, 2025",64470.27,3,Yes,6.3,Semi-Urban
+PAT11247,Apollo Med,Cataract,MINOR,12-08-2024,59634.65,2,yes,4.9,urban
+PAT11377,Green Valley Hosp,Bypass Surgery,MINOR,04-05-2022,186469.24,ten,Yes,2.7,Semi-Urban
+PAT10033,City Care,Gallbladder Removal,major,"Mar 09, 2025",105461.62,9,No,3.2,Semi-Urban
+PAT11057,City Care,Cataract,Major,"Sep 01, 2025",216622.91,1,Yes,4.5,Rural
+PAT10676,City Care,Knee Replacement,Major,27-06-2024,179406.95,1,Yes,1.9,Rural
+PAT10685,city care,Bypass Surgery,Major,10-17-2023,34854.3,8,yes,3.9,Rural
+PAT10857,City Care,Knee Replacement,Major,20-01-2023,,12,yes,1.5,Rural
+PAT11349,Green Valley Hosp,Gallbladder Removal,Major,"Sep 21, 2023",159365.39,10,No,2.5,Rural
+PAT10346,city care,Bypass Surgery,MINOR,16-04-2022,291338.87,12,yes,3.6,urban
+PAT11458,Green Valley Hosp,Bypass Surgery,MINOR,16-01-2022,191274.13,3,Yes,2.3,Rural
+PAT10388,City Care,Bypass Surgery,Major,09-16-2024,298677.95,2,Yes,1,urban
+PAT11326,Apollo Med,Appendectomy,Minor,01-12-2025,172224.96,11,Yes,1,urban
+PAT10613,Apollo Med,Bypass Surgery,major,01-26-2024,49162.78,9,NO,4,urban
+PAT11358,Green Valley Hosp,Cataract,major,27-06-2024,124683.66,13,NO,4.9,Semi-Urban
+PAT10994,Apollo Med,Appendectomy,Minor,09-19-2022,90028.01,6,No,2.9,Semi-Urban
+PAT10015,city care,Bypass Surgery,Major,14-11-2023,147863.12,2,No,,urban
+PAT11074,Apollo Med,Appendectomy,major,04-28-2023,210878.3,6,NO,2.8,Urban
+PAT10651,Green Valley Hosp,Gallbladder Removal,MINOR,05-28-2024,90972.16,12,No,2.1,Rural
+PAT10761,Green Valley Hosp,Knee Replacement,Major,30-06-2022,101880.38,14,No,1.6,Rural
+PAT10327,City Care,Gallbladder Removal,Minor,"Nov 21, 2025",105094.91,10,yes,2.5,Urban
+PAT10095,City Care,Gallbladder Removal,Minor,"Feb 12, 2023",155503.07,12,No,1.2,Semi-Urban
+PAT10975,CITY CARE,Appendectomy,MINOR,08-03-2023,228387.76,5,No,3.7,Rural
+PAT10206,CITY CARE,Gallbladder Removal,Major,"Aug 31, 2024",254747.98,7,NO,3.2,Semi-Urban
+PAT10130,Apollo Med,Cataract,MINOR,29-09-2025,-54803.88,14,NO,3.7,Urban
+PAT10066,city care,Bypass Surgery,Major,08-07-2025,176026.16,11,yes,1.1,Semi-Urban
+PAT10553,city care,Appendectomy,major,05-07-2023,158582.73,1,yes,4.1,Urban
+PAT11096,CITY CARE,Cataract,Major,"Mar 08, 2022",276110.31,6,NO,1,Urban
+PAT11278,Green Valley Hosp,Knee Replacement,MINOR,01-08-2022,110759.95,11,NO,2,urban
+PAT10848,Apollo Med,Bypass Surgery,MINOR,29-12-2023,302881.45,12,NO,3.4,Semi-Urban
+PAT10078,Green Valley Hosp,Gallbladder Removal,Major,11-07-2022,128456.52,14,Yes,1.5,Urban
+PAT11395,City Care,Cataract,Minor,13-02-2023,223160.15,2,No,,Urban
+PAT11391,Green Valley Hosp,Cataract,major,01-19-2024,108816.72,8,NO,2.1,Semi-Urban
+PAT11137,CITY CARE,Bypass Surgery,MINOR,03-10-2023,159549.19,10,NO,,Urban
+PAT10005,City Care,Cataract,Minor,12-03-2025,281960.65,3,NO,1.3,urban
+PAT10433,city care,Cataract,Major,03-11-2022,148723.79,11,NO,6.9,Urban
+PAT10630,city care,Knee Replacement,Minor,28-03-2022,210887.13,10,No,3.3,Semi-Urban
+PAT10970,CITY CARE,Cataract,Major,29-02-2024,152621.15,9,yes,1.3,Urban
+PAT10491,Green Valley Hosp,Bypass Surgery,MINOR,13-02-2024,133134.11,8,NO,2.4,urban
+PAT11026,City Care,Gallbladder Removal,major,11-02-2023,220040.92,3,yes,3,urban
+PAT10974,city care,Bypass Surgery,Major,"Apr 05, 2022",214270.72,10,Yes,3.3,Rural
+PAT10216,Apollo Med,Knee Replacement,Major,"Jul 17, 2023",250865.7,14,NO,1.7,Urban
+PAT11307,city care,Gallbladder Removal,major,05-05-2023,71520.66,6,Yes,4.5,Urban
+PAT10938,City Care,Knee Replacement,MINOR,20-01-2025,262100.81,8,No,3.4,Rural
+PAT10085,CITY CARE,Gallbladder Removal,major,"Apr 09, 2024",172294.68,1,Yes,2,urban
+PAT11266,Apollo Med,Bypass Surgery,MINOR,"Feb 08, 2023",63539.76,5,NO,1.2,urban
+PAT11466,city care,Bypass Surgery,MINOR,"Jul 23, 2022",175267.71,10,No,1.5,Semi-Urban
+PAT10376,city care,Appendectomy,MINOR,08-04-2022,174361.21,14,yes,5.5,urban
+PAT11046,City Care,Appendectomy,Minor,03-30-2022,96231.59,8,Yes,2.6,Rural
+PAT10807,City Care,Cataract,Minor,"Aug 02, 2024",162636.7,9,Yes,4.1,Urban
+PAT10375,city care,Appendectomy,Minor,31-05-2022,-125091,12,No,2.1,Semi-Urban
+PAT10773,Green Valley Hosp,Cataract,Major,30-11-2025,195849.88,14,No,2.6,urban
+PAT10352,CITY CARE,Bypass Surgery,Major,"Sep 24, 2022",234192.09,12,No,4.2,Semi-Urban
+PAT11467,city care,Gallbladder Removal,Minor,12-07-2022,63207.32,12,yes,4.4,Urban
+PAT10580,city care,Gallbladder Removal,Major,"Dec 30, 2023",192438.51,11,No,4.6,urban
+PAT11082,CITY CARE,Gallbladder Removal,Major,"Apr 21, 2022",195109.28,8,yes,2.8,Semi-Urban
+PAT11280,City Care,Knee Replacement,Minor,21-05-2025,58445.12,5,yes,3.7,Rural
+PAT11155,Green Valley Hosp,Gallbladder Removal,Minor,"May 20, 2025",172206.11,14,yes,7.8,Rural
+PAT10374,city care,Appendectomy,Minor,"Nov 10, 2022",159905.56,9,NO,4.4,Semi-Urban
+PAT10800,Green Valley Hosp,Appendectomy,major,28-10-2025,-125981.41,7,yes,1.6,Rural
+PAT10831,City Care,Gallbladder Removal,Major,"Apr 22, 2022",70415.16,4,yes,4.8,urban
+PAT11270,Green Valley Hosp,Appendectomy,major,"Dec 30, 2025",215005.65,8,Yes,2.2,urban
+PAT10691,Apollo Med,Gallbladder Removal,Major,09-27-2023,,6,Yes,1.8,Semi-Urban
+PAT11101,Apollo Med,Cataract,MINOR,"Aug 19, 2024",207327.23,4,No,2.1,urban
+PAT11432,city care,Knee Replacement,Major,24-09-2022,-106085.51,6,yes,4,Rural
+PAT10543,City Care,Bypass Surgery,MINOR,12-01-2024,91507.84,9,No,3.9,Semi-Urban
+PAT10517,CITY CARE,Bypass Surgery,major,16-01-2025,224789.49,4,No,2.7,Semi-Urban
+PAT10134,Apollo Med,Cataract,Minor,11-06-2024,119940.01,14,No,2.3,Rural
+PAT11379,Apollo Med,Appendectomy,MINOR,10-10-2025,180165.97,4,No,2.7,urban
+PAT10019,City Care,Knee Replacement,Minor,06-17-2024,181488.21,10,No,2.1,Rural
+PAT10810,Green Valley Hosp,Knee Replacement,MINOR,13-08-2024,182485.7,11,NO,,Rural
+PAT10072,Green Valley Hosp,Knee Replacement,Major,15-12-2025,254159.55,7,NO,,Semi-Urban
+PAT10306,City Care,Bypass Surgery,MINOR,"May 30, 2022",210630,14,yes,1.2,Rural
+PAT10706,Apollo Med,Appendectomy,Minor,14-12-2025,175496.9,9,yes,,Semi-Urban
+PAT10184,Apollo Med,Appendectomy,major,01-07-2024,58221.03,8,yes,3.8,Rural
+PAT11033,CITY CARE,Cataract,major,21-11-2024,167318.57,9,Yes,3.5,Urban
+PAT10303,CITY CARE,Cataract,MINOR,06-12-2025,229042.58,11,Yes,2.3,urban
+PAT10403,City Care,Knee Replacement,Minor,"May 20, 2023",86052.87,9,NO,2.2,Semi-Urban
+PAT10929,Apollo Med,Bypass Surgery,MINOR,07-11-2024,100143.3,11,No,4.9,Rural
+PAT11055,Green Valley Hosp,Knee Replacement,major,03-12-2023,68799.44,4,Yes,4.8,Rural
+PAT10868,Green Valley Hosp,Appendectomy,Minor,11-12-2025,308256.22,8,yes,1.9,Semi-Urban
+PAT10209,Green Valley Hosp,Appendectomy,Major,28-12-2024,72475.33,2,NO,2.8,Urban
+PAT10809,Green Valley Hosp,Bypass Surgery,Minor,10-05-2025,125741.87,14,yes,1.3,urban
+PAT10031,city care,Appendectomy,major,10-21-2025,94890.48,1,NO,1.6,Rural
+PAT10468,Green Valley Hosp,Knee Replacement,MINOR,"Mar 17, 2024",36660.03,1,NO,2.3,Semi-Urban
+PAT10409,Apollo Med,Appendectomy,Major,"May 02, 2024",266959.2,14,NO,1.8,Rural
+PAT11201,CITY CARE,Bypass Surgery,Major,07-06-2025,105107.75,13,yes,1.1,Urban
+PAT10861,City Care,Appendectomy,Major,15-07-2023,42709.42,9,yes,2.2,Semi-Urban
+PAT10448,Apollo Med,Appendectomy,Major,03-14-2025,57819.4,6,yes,3.6,urban
+PAT11138,CITY CARE,Appendectomy,Minor,23-08-2022,182974.71,5,NO,3.2,urban
+PAT11386,city care,Gallbladder Removal,Minor,"Jun 23, 2024",167954.49,1,NO,1.5,Rural
+PAT11419,Apollo Med,Gallbladder Removal,major,16-05-2022,73273.8,11,yes,4.7,Rural
+PAT10967,Apollo Med,Cataract,major,08-06-2023,164794.39,10,Yes,1.2,Semi-Urban
+PAT10145,Green Valley Hosp,Cataract,MINOR,10-10-2022,142734.4,4,NO,4.9,Semi-Urban
+PAT10566,Green Valley Hosp,Gallbladder Removal,Major,"Dec 18, 2022",70588.98,2,yes,1.5,Urban
+PAT10178,city care,Cataract,MINOR,"Apr 06, 2024",100394.11,14,Yes,2,Urban
+PAT11263,city care,Knee Replacement,Major,"Apr 12, 2023",147750.39,12,Yes,2.3,urban
+PAT10444,city care,Cataract,major,12-08-2023,87394.32,12,yes,4.8,Rural
+PAT10878,Green Valley Hosp,Gallbladder Removal,MINOR,22-04-2023,,6,NO,1.5,Semi-Urban
+PAT11002,Green Valley Hosp,Cataract,Major,"Jun 11, 2023",150239.13,5,NO,2.7,Urban
+PAT11028,city care,Knee Replacement,major,27-11-2022,206443.02,5,yes,6.3,urban
+PAT10682,Apollo Med,Bypass Surgery,major,03-11-2022,308841.15,9,NO,4.2,Semi-Urban
+PAT11094,CITY CARE,Cataract,major,07-10-2024,98169.15,1,NO,4.9,urban
+PAT10879,City Care,Bypass Surgery,Major,03-11-2022,50715.05,8,Yes,2.9,Semi-Urban
+PAT10240,Apollo Med,Appendectomy,Major,21-06-2025,242645.51,13,Yes,4,Semi-Urban
+PAT11060,CITY CARE,Bypass Surgery,Minor,04-11-2023,208099.56,12,NO,4.1,urban
+PAT10081,Green Valley Hosp,Bypass Surgery,MINOR,15-10-2025,140399.23,2,No,3.2,Semi-Urban
+PAT10833,Apollo Med,Appendectomy,Major,"Apr 12, 2022",27354.47,12,yes,3.4,Urban
+PAT10274,CITY CARE,Appendectomy,major,"Jun 04, 2024",159785.68,5,No,2.2,Urban
+PAT11374,CITY CARE,Gallbladder Removal,MINOR,12-11-2023,142796.52,9,No,1.7,urban
+PAT10930,Green Valley Hosp,Bypass Surgery,Minor,13-08-2025,284245.5,1,yes,3.2,Rural
+PAT10055,City Care,Bypass Surgery,MINOR,"Aug 18, 2023",,7,yes,1.3,Urban
+PAT11011,city care,Knee Replacement,Major,12-10-2022,172206.04,12,NO,4.6,Semi-Urban
+PAT11050,Green Valley Hosp,Bypass Surgery,Minor,05-08-2024,166106.76,13,yes,1.8,Semi-Urban
+PAT10741,city care,Cataract,Minor,15-05-2022,150330.37,14,yes,5,Rural
+PAT10186,Apollo Med,Bypass Surgery,major,14-03-2024,56886.92,ten,No,4,Semi-Urban
+PAT10914,City Care,Appendectomy,MINOR,17-10-2024,,11,Yes,4.7,urban
+PAT10417,City Care,Bypass Surgery,Major,26-09-2023,183820.9,3,Yes,3.9,urban
+PAT10067,Green Valley Hosp,Bypass Surgery,Minor,30-07-2022,243758.06,9,yes,2.6,Rural
+PAT10600,city care,Cataract,Minor,25-08-2024,254873.9,10,No,4.7,Urban
+PAT11256,CITY CARE,Gallbladder Removal,MINOR,"Feb 09, 2022",45596.43,ten,NO,4.9,Urban
+PAT10728,Green Valley Hosp,Bypass Surgery,Major,"Dec 08, 2023",177717.44,9,Yes,3,Urban
+PAT11393,Green Valley Hosp,Cataract,Minor,"Dec 16, 2022",64630.02,9,yes,1.7,Rural
+PAT11459,city care,Appendectomy,MINOR,26-07-2023,211236.99,14,NO,1.2,Semi-Urban
+PAT11449,Apollo Med,Bypass Surgery,major,"Sep 24, 2023",104591.95,6,yes,2.7,Urban
+PAT10732,Apollo Med,Bypass Surgery,Major,"Feb 13, 2023",236503.23,4,Yes,2.7,Urban
+PAT10177,city care,Bypass Surgery,Minor,11-12-2022,,9,yes,2.2,Rural
+PAT10386,Green Valley Hosp,Bypass Surgery,Minor,19-06-2024,73227.32,10,No,4.5,Urban
+PAT10423,City Care,Gallbladder Removal,Major,"Oct 13, 2024",190956.41,4,NO,6.9,urban
+PAT10234,City Care,Gallbladder Removal,Major,07-12-2025,176353.42,3,No,,Urban
+PAT10907,Apollo Med,Bypass Surgery,Minor,25-03-2025,108996.95,1,yes,2.4,urban
+PAT11314,city care,Bypass Surgery,Major,22-11-2023,8701.1,8,NO,2.8,Semi-Urban
+PAT10594,Green Valley Hosp,Bypass Surgery,Major,"Jan 30, 2023",-106805.06,14,Yes,,Urban
+PAT11327,Green Valley Hosp,Cataract,MINOR,"May 02, 2024",,4,yes,4.3,urban
+PAT10523,CITY CARE,Bypass Surgery,Minor,12-03-2025,63104.49,12,Yes,4,Rural
+PAT11254,City Care,Knee Replacement,Minor,07-04-2025,202326.48,13,No,2.4,urban
+PAT11316,Green Valley Hosp,Bypass Surgery,Minor,24-11-2025,210952.11,12,NO,3.7,Rural
+PAT10367,city care,Bypass Surgery,Major,11-04-2022,264314.44,10,Yes,2,Rural
+PAT10415,Green Valley Hosp,Bypass Surgery,major,"Aug 02, 2024",-28893.51,14,NO,2,urban
+PAT10827,city care,Gallbladder Removal,major,07-05-2024,74326.71,14,yes,3.4,urban
+PAT10428,Apollo Med,Knee Replacement,major,"Oct 19, 2023",322082.72,4,Yes,2,Rural
+PAT10083,city care,Bypass Surgery,MINOR,11-08-2025,122137.45,4,yes,2.8,Semi-Urban
+PAT10585,CITY CARE,Cataract,major,26-01-2023,-22755.33,4,yes,1.9,Rural
+PAT10947,Green Valley Hosp,Bypass Surgery,MINOR,"May 11, 2022",168608.17,8,yes,4.2,Urban
+PAT10018,Apollo Med,Knee Replacement,Minor,16-05-2024,211450.06,6,Yes,3,Semi-Urban
+PAT11454,city care,Knee Replacement,Minor,04-05-2025,157929.85,14,NO,3.3,Rural
+PAT11422,City Care,Knee Replacement,major,07-16-2023,-234176.86,1,NO,4.1,Semi-Urban
+PAT10531,Green Valley Hosp,Cataract,major,19-12-2025,170491.61,6,Yes,3.2,Rural
+PAT10200,Green Valley Hosp,Cataract,MINOR,09-04-2024,176814.31,3,NO,4.2,urban
+PAT10611,Green Valley Hosp,Cataract,Minor,30-01-2022,86300.32,2,No,2.1,Semi-Urban
+PAT11115,city care,Gallbladder Removal,Major,29-09-2023,238515.78,11,No,1.2,Semi-Urban
+PAT10391,City Care,Gallbladder Removal,MINOR,31-07-2022,-155684.39,2,NO,4.6,Rural
+PAT10068,Green Valley Hosp,Bypass Surgery,major,08-05-2022,269902.88,8,yes,3.3,Semi-Urban
+PAT10743,City Care,Cataract,major,"Feb 08, 2025",,4,No,5,Rural
+PAT11390,CITY CARE,Bypass Surgery,major,08-17-2024,,4,yes,3.1,Semi-Urban
+PAT10020,Green Valley Hosp,Knee Replacement,major,21-08-2023,109335.95,7,NO,,Semi-Urban
+PAT10486,City Care,Gallbladder Removal,Minor,"Oct 11, 2025",149975.14,9,No,,urban
+PAT10279,City Care,Cataract,major,05-06-2022,153604.52,1,No,4.6,urban
+PAT10124,Green Valley Hosp,Cataract,major,05-12-2024,194196.4,7,NO,1.5,Urban
+PAT10529,City Care,Cataract,major,25-10-2022,102002.05,6,yes,2.2,Urban
+PAT10228,Apollo Med,Appendectomy,Minor,10-07-2024,227105.87,14,yes,4.2,Urban
+PAT10040,Green Valley Hosp,Cataract,MINOR,29-11-2025,148029.92,3,Yes,2.8,Urban
+PAT10624,CITY CARE,Gallbladder Removal,MINOR,30-08-2025,153973.7,11,NO,7.3,urban
+PAT10030,city care,Knee Replacement,Major,12-08-2023,250418.99,ten,NO,1.2,Rural
+PAT11312,Apollo Med,Appendectomy,MINOR,"Aug 20, 2024",163444.1,1,No,3.9,Semi-Urban
+PAT11496,Apollo Med,Gallbladder Removal,Minor,28-11-2025,214277.84,10,NO,3,Urban
+PAT10317,Apollo Med,Knee Replacement,Major,18-08-2025,238501.33,10,NO,2.8,urban
+PAT10476,Green Valley Hosp,Cataract,Major,20-05-2024,85519.13,14,NO,4.2,Semi-Urban
+PAT11448,city care,Knee Replacement,MINOR,"Aug 16, 2023",130079.88,11,No,3.1,Rural
+PAT10650,City Care,Knee Replacement,MINOR,12-03-2022,-60168.27,5,No,6.9,Semi-Urban
+PAT11395,City Care,Cataract,Minor,13-02-2023,223160.15,2,No,,Urban
+PAT10007,city care,Appendectomy,MINOR,"May 23, 2023",285658.46,10,yes,4,Semi-Urban
+PAT10187,Apollo Med,Knee Replacement,MINOR,05-10-2025,213108.73,4,No,4.8,urban
+PAT10671,CITY CARE,Appendectomy,major,"Sep 01, 2024",81441.13,8,NO,2.2,urban
+PAT11274,Apollo Med,Appendectomy,Minor,08-14-2024,191040.66,13,yes,6.8,Semi-Urban
+PAT11495,Green Valley Hosp,Gallbladder Removal,major,24-09-2022,-112675.41,9,Yes,4.1,Rural
+PAT10591,City Care,Bypass Surgery,Minor,21-10-2023,124319.02,13,NO,2.3,Semi-Urban
+PAT10633,Apollo Med,Appendectomy,major,10-01-2023,205391.79,12,Yes,3.8,urban
+PAT10396,city care,Knee Replacement,Minor,02-12-2022,231912.44,8,NO,3.1,Semi-Urban
+PAT10280,city care,Cataract,Minor,"Jan 25, 2022",260563.43,13,Yes,2.9,Rural
+PAT11345,city care,Bypass Surgery,major,06-15-2023,155488.74,14,Yes,2.9,Semi-Urban
+PAT10036,Green Valley Hosp,Gallbladder Removal,Major,05-20-2023,169421.28,13,NO,2.3,Urban
+PAT10245,Apollo Med,Gallbladder Removal,Minor,30-08-2022,150482.35,8,yes,3.7,Rural
+PAT10985,Apollo Med,Bypass Surgery,Major,11-09-2024,57842.25,11,Yes,2.3,Rural
+PAT10704,City Care,Cataract,Major,"Sep 08, 2022",119839.39,13,No,1.6,Rural
+PAT10937,City Care,Gallbladder Removal,Minor,05-04-2025,307030.7,14,Yes,,urban
+PAT10905,Green Valley Hosp,Knee Replacement,Major,05-06-2023,226850.41,9,No,3.2,Semi-Urban
+PAT10610,city care,Cataract,MINOR,12-12-2022,113602.94,7,NO,3.1,Semi-Urban
+PAT10702,CITY CARE,Knee Replacement,Major,01-14-2023,85567.89,5,Yes,2.8,urban
+PAT10501,Green Valley Hosp,Appendectomy,Major,"Nov 13, 2023",231836.89,1,yes,7.4,urban
+PAT11202,Green Valley Hosp,Knee Replacement,major,27-07-2025,74692.47,5,Yes,4.3,Rural
+PAT11108,Apollo Med,Gallbladder Removal,MINOR,14-08-2022,229224.45,13,No,1.8,urban
+PAT11479,Apollo Med,Appendectomy,MINOR,"Aug 17, 2022",140372.74,12,Yes,3.5,Semi-Urban
+PAT10882,City Care,Gallbladder Removal,MINOR,21-08-2024,198107.97,7,Yes,1.6,Urban
+PAT10928,Apollo Med,Gallbladder Removal,MINOR,05-12-2024,-53795.23,9,NO,2.3,Urban
+PAT10500,City Care,Cataract,major,25-12-2022,214616.02,12,Yes,6.5,Rural
+PAT10251,city care,Knee Replacement,Major,"Apr 13, 2025",233387.74,1,Yes,1.3,urban
+PAT10456,CITY CARE,Appendectomy,Major,"Dec 04, 2022",181541.5,1,No,4.1,Urban
+PAT10993,Apollo Med,Knee Replacement,MINOR,19-01-2023,125859.13,14,yes,1.8,urban
+PAT10198,City Care,Knee Replacement,major,08-10-2024,144399.06,ten,yes,3.6,urban
+PAT11486,city care,Gallbladder Removal,MINOR,15-02-2024,154229.75,2,No,1.4,urban
+PAT10102,City Care,Knee Replacement,Minor,21-10-2024,184870.06,3,Yes,2.4,urban
+PAT10849,CITY CARE,Cataract,MINOR,30-08-2025,-21133.32,10,NO,4.2,Rural
+PAT11021,Apollo Med,Bypass Surgery,MINOR,25-08-2022,112972.84,14,Yes,2.4,Semi-Urban
+PAT10917,city care,Knee Replacement,Minor,"Mar 12, 2023",67264.25,13,Yes,2.9,Urban
+PAT10289,City Care,Bypass Surgery,major,27-01-2025,146268.44,6,yes,3.3,Rural
+PAT10694,Green Valley Hosp,Cataract,Major,"Jan 29, 2025",253643.52,13,NO,,Rural
+PAT10044,City Care,Knee Replacement,MINOR,04-10-2022,231019.12,12,yes,1.3,Urban
+PAT10230,City Care,Cataract,MINOR,21-05-2024,179339.67,7,Yes,3.4,urban
+PAT10212,Apollo Med,Appendectomy,Major,"Oct 13, 2023",191038.63,5,No,4.7,urban
+PAT11398,City Care,Cataract,Major,15-07-2022,248685.29,3,No,2.1,Semi-Urban
+PAT10764,Green Valley Hosp,Appendectomy,Minor,11-17-2023,86123.89,10,No,,Rural
+PAT10128,CITY CARE,Gallbladder Removal,Major,"May 12, 2025",177411.04,6,No,3.2,urban
+PAT11123,CITY CARE,Gallbladder Removal,major,21-09-2024,171786.58,2,yes,,Rural
+PAT10988,City Care,Gallbladder Removal,Minor,04-02-2024,69397.54,12,No,4,urban
+PAT11372,Green Valley Hosp,Knee Replacement,Major,"Aug 14, 2022",325109.82,2,yes,4,urban
+PAT11217,City Care,Gallbladder Removal,major,19-08-2022,244348.82,5,yes,3.5,Urban
+PAT10294,Green Valley Hosp,Knee Replacement,Major,18-11-2025,221273.34,8,NO,3.6,Urban
+PAT11362,Green Valley Hosp,Gallbladder Removal,MINOR,08-18-2024,-246186.87,14,yes,1.7,Semi-Urban
+PAT11015,City Care,Gallbladder Removal,Major,23-08-2023,174978.53,6,Yes,4.5,Rural
+PAT10812,CITY CARE,Knee Replacement,Minor,12-20-2023,27910.7,10,No,1.1,Rural
+PAT10319,CITY CARE,Bypass Surgery,Major,04-08-2024,30409.87,ten,No,1.1,Urban
+PAT11005,Green Valley Hosp,Knee Replacement,MINOR,"Nov 15, 2025",70516.78,12,NO,1.5,Urban
+PAT10778,Apollo Med,Bypass Surgery,MINOR,12-20-2023,151222.25,10,yes,2.8,Rural
+PAT11482,Apollo Med,Gallbladder Removal,major,30-12-2024,-91063.37,4,yes,4.8,Semi-Urban
+PAT10313,city care,Knee Replacement,MINOR,"May 27, 2023",297870.4,3,NO,4.6,Rural
+PAT11245,Apollo Med,Gallbladder Removal,Minor,05-05-2022,207206.88,10,No,5.2,Semi-Urban
+PAT11441,Apollo Med,Bypass Surgery,Major,06-05-2025,,13,No,3,Urban
+PAT10414,City Care,Cataract,Major,08-29-2025,135232.07,12,NO,1.5,urban
+PAT10946,City Care,Appendectomy,major,21-11-2025,87420.23,4,No,4.3,Rural
+PAT10497,CITY CARE,Cataract,Major,24-08-2023,164986.41,5,Yes,1.2,urban
+PAT11427,CITY CARE,Bypass Surgery,major,16-06-2022,144516.32,2,Yes,1.5,Semi-Urban
+PAT10300,Apollo Med,Gallbladder Removal,Minor,"Jun 16, 2023",305239.68,11,No,1.4,urban
+PAT10628,CITY CARE,Gallbladder Removal,Major,10-21-2025,228985.71,14,No,2.1,Rural
+PAT11394,city care,Cataract,Major,13-09-2022,122096.52,13,yes,2.3,urban
+PAT10895,Green Valley Hosp,Appendectomy,major,11-10-2025,178743,7,NO,4,urban
+PAT10946,City Care,Appendectomy,major,21-11-2025,87420.23,4,No,4.3,Rural
+PAT11101,Apollo Med,Cataract,MINOR,"Aug 19, 2024",207327.23,4,No,2.1,urban
+PAT10373,CITY CARE,Appendectomy,major,11-01-2025,191566.97,8,No,1.2,Urban
+PAT10299,city care,Gallbladder Removal,major,01-11-2024,164330.14,5,No,2.5,urban
+PAT11033,CITY CARE,Cataract,major,21-11-2024,167318.57,9,Yes,3.5,Urban
+PAT11469,Green Valley Hosp,Bypass Surgery,MINOR,10-02-2023,72284.03,8,NO,3.1,urban
+PAT10965,Apollo Med,Gallbladder Removal,Minor,"Nov 01, 2022",33506.23,3,yes,2.7,Urban
+PAT10708,Apollo Med,Gallbladder Removal,Minor,16-06-2023,184994.44,6,yes,,urban
+PAT10176,Apollo Med,Gallbladder Removal,Major,27-02-2023,66737.17,4,Yes,3.7,Semi-Urban
+PAT10108,Apollo Med,Cataract,major,20-02-2023,140284.11,1,Yes,3.2,urban
+PAT11320,Green Valley Hosp,Cataract,Minor,"Jul 08, 2025",92072.51,3,No,7.7,Semi-Urban
+PAT11300,City Care,Bypass Surgery,Minor,"Apr 02, 2022",156399.84,12,yes,2.8,urban
+PAT10616,Green Valley Hosp,Gallbladder Removal,major,11-09-2022,194632.53,9,yes,1.9,Rural
+PAT11020,Green Valley Hosp,Bypass Surgery,MINOR,29-01-2022,,10,NO,3.7,Rural
+PAT11369,CITY CARE,Bypass Surgery,major,23-10-2025,202162.64,3,Yes,1.3,Rural
+PAT11424,CITY CARE,Cataract,Minor,04-26-2025,196133.95,10,Yes,4.1,Rural
+PAT11081,city care,Cataract,major,22-10-2023,250023.79,14,No,7.9,Semi-Urban
+PAT11018,City Care,Bypass Surgery,MINOR,23-10-2025,25059.34,7,NO,7.9,Urban
+PAT10970,CITY CARE,Cataract,Major,29-02-2024,152621.15,9,yes,1.3,Urban
+PAT10776,Apollo Med,Knee Replacement,Minor,11-14-2024,202358.26,2,No,2.5,urban
+PAT10568,City Care,Bypass Surgery,MINOR,13-06-2025,215911.72,6,NO,4.5,Rural
+PAT10656,Green Valley Hosp,Cataract,Major,"Mar 07, 2023",149022.24,11,Yes,2.2,urban
+PAT10956,City Care,Bypass Surgery,Minor,04-11-2024,203106.18,12,yes,3.5,Semi-Urban
+PAT10362,Apollo Med,Appendectomy,Minor,11-27-2025,59395.9,5,Yes,3,Rural
+PAT10244,Apollo Med,Gallbladder Removal,Major,12-15-2025,32161.79,3,No,3.7,Urban
+PAT10418,city care,Appendectomy,Minor,05-17-2023,209055.11,6,yes,4,Semi-Urban
+PAT10267,city care,Gallbladder Removal,Minor,06-04-2023,105559.42,6,No,5,Rural
+PAT10109,city care,Bypass Surgery,major,10-10-2023,103317.06,6,NO,1.1,Urban
+PAT10399,City Care,Knee Replacement,Major,07-13-2022,140645.46,13,Yes,2.5,urban
+PAT11355,Apollo Med,Cataract,Minor,"Oct 06, 2024",24441.71,1,NO,,Rural
+PAT10080,CITY CARE,Appendectomy,Minor,"May 14, 2023",145837.22,7,yes,,Urban
+PAT10009,City Care,Bypass Surgery,Major,"Nov 06, 2022",-4233.73,12,No,1.9,Rural
+PAT10814,city care,Gallbladder Removal,Minor,11-20-2023,223581.94,9,No,3.4,Urban
+PAT11194,Green Valley Hosp,Cataract,Major,19-12-2022,218182.42,4,NO,3.6,Urban
+PAT10659,CITY CARE,Knee Replacement,MINOR,24-03-2025,158954.05,12,yes,4.9,Rural
+PAT11337,Apollo Med,Appendectomy,Major,20-01-2024,138744.66,8,NO,4.8,urban
+PAT11214,CITY CARE,Cataract,Minor,"Aug 06, 2023",179334.29,2,yes,3.1,Urban
+PAT10190,CITY CARE,Appendectomy,MINOR,03-13-2025,172809,8,No,4.4,Semi-Urban
+PAT10372,city care,Bypass Surgery,major,01-30-2023,20123.7,10,No,7.3,Urban
+PAT10243,city care,Cataract,Major,08-22-2022,44326.71,12,yes,2.2,urban
+PAT10701,Apollo Med,Gallbladder Removal,major,08-18-2022,189015.24,2,yes,1.5,Urban
+PAT10534,city care,Gallbladder Removal,major,26-12-2025,81684.41,3,Yes,3.5,Semi-Urban
+PAT11361,city care,Knee Replacement,Minor,"Nov 08, 2025",234366.31,2,No,4,urban
+PAT10112,Apollo Med,Knee Replacement,major,15-08-2023,52929.22,13,Yes,2.6,Semi-Urban
+PAT10201,City Care,Gallbladder Removal,Major,03-09-2023,73967.44,10,yes,3.4,Semi-Urban
+PAT11259,City Care,Appendectomy,major,24-11-2025,227612.33,7,Yes,,Semi-Urban
+PAT10643,Apollo Med,Knee Replacement,Minor,"May 09, 2023",245360.96,12,yes,1.6,Urban
+PAT11203,City Care,Cataract,Minor,24-02-2024,131558.94,5,Yes,4.1,Urban
+PAT10164,CITY CARE,Appendectomy,Major,17-05-2023,-159276.33,9,Yes,2.5,urban
+PAT11296,city care,Gallbladder Removal,MINOR,12-02-2022,126074.44,6,yes,1,Semi-Urban
+PAT10510,city care,Cataract,major,12-25-2023,119351.51,8,No,1.8,urban
+PAT10507,Green Valley Hosp,Cataract,Minor,"Oct 14, 2022",218048.42,4,NO,1.4,Urban
+PAT11288,Green Valley Hosp,Knee Replacement,major,14-08-2022,240953.55,2,No,1.2,Urban
+PAT10305,CITY CARE,Gallbladder Removal,Major,08-06-2025,168453.5,14,No,1.5,urban
+PAT10520,city care,Cataract,MINOR,23-03-2022,-208733.28,9,yes,4.4,Rural
+PAT11156,Green Valley Hosp,Cataract,major,"Aug 17, 2022",166672.61,10,NO,3.6,Urban
+PAT10037,city care,Cataract,Minor,22-07-2024,253796.14,8,No,4.5,Rural
+PAT11384,Green Valley Hosp,Knee Replacement,MINOR,05-04-2024,232798.29,14,NO,2,urban
+PAT11333,CITY CARE,Cataract,MINOR,07-08-2023,171222.44,3,yes,4.7,urban
+PAT11124,city care,Gallbladder Removal,Major,09-30-2022,166118.35,12,Yes,1.3,urban
+PAT10871,City Care,Knee Replacement,Major,08-28-2023,34961.61,12,NO,2.1,Urban
+PAT11279,CITY CARE,Knee Replacement,major,01-10-2025,-50.89,14,yes,2.9,Rural
+PAT10989,city care,Knee Replacement,Major,02-08-2022,288108.3,7,No,1.6,urban
+PAT10436,City Care,Gallbladder Removal,Major,12-17-2025,219671.82,11,yes,4.9,Rural
+PAT10528,City Care,Bypass Surgery,Minor,06-03-2024,109592.23,4,NO,3.4,Urban
+PAT10344,City Care,Gallbladder Removal,major,"Mar 16, 2023",271348.59,10,No,3,Semi-Urban
+PAT10090,city care,Knee Replacement,Major,09-02-2024,153547.2,8,Yes,2.2,urban
+PAT10478,City Care,Bypass Surgery,MINOR,10-03-2023,135057.04,12,No,4.4,Urban
+PAT10326,CITY CARE,Appendectomy,major,01-02-2022,63802.25,1,yes,3.2,Urban
+PAT10062,Apollo Med,Appendectomy,MINOR,05-26-2024,,2,yes,4.2,Semi-Urban
+PAT10057,City Care,Gallbladder Removal,MINOR,"May 24, 2025",176621.2,11,No,3.3,urban
+PAT11446,City Care,Bypass Surgery,major,22-10-2023,144359.25,1,NO,3.8,Semi-Urban
+PAT10292,Apollo Med,Knee Replacement,Minor,24-01-2023,345074.46,7,Yes,3.2,Urban
+PAT11290,Green Valley Hosp,Bypass Surgery,major,12-02-2024,119100.27,1,NO,4,Rural
+PAT11493,city care,Bypass Surgery,Major,07-02-2022,385311.48,6,No,1,Urban
+PAT10462,CITY CARE,Knee Replacement,major,24-10-2022,-17372.37,ten,No,3.3,urban
+PAT10387,City Care,Knee Replacement,Major,"Jan 07, 2022",11370.88,11,No,2.5,Rural
+PAT11302,Green Valley Hosp,Cataract,Major,28-11-2024,205146.26,10,No,5,Urban
+PAT10021,city care,Bypass Surgery,major,07-02-2024,209724.65,7,yes,4.6,Semi-Urban
+PAT10828,CITY CARE,Gallbladder Removal,Minor,12-09-2023,150730.33,3,yes,2,urban
+PAT10642,City Care,Knee Replacement,MINOR,25-03-2025,94251.21,7,Yes,1.1,Urban
+PAT11045,Green Valley Hosp,Gallbladder Removal,major,10-05-2025,111574.84,8,yes,2.8,Urban
+PAT10064,CITY CARE,Cataract,Major,01-08-2024,-4282.8,1,NO,3.9,Rural
+PAT11368,Apollo Med,Gallbladder Removal,Minor,02-04-2022,44801.14,12,Yes,4.8,urban
+PAT10705,CITY CARE,Cataract,MINOR,"May 23, 2025",341896.1,13,NO,7.9,Rural
+PAT10283,Apollo Med,Cataract,major,08-25-2024,116431.63,1,yes,3.6,Semi-Urban
+PAT10816,City Care,Cataract,MINOR,07-11-2025,288239.04,7,yes,,urban
+PAT10208,CITY CARE,Appendectomy,Minor,03-03-2025,159270.14,11,Yes,2.9,urban
+PAT10114,Apollo Med,Bypass Surgery,MINOR,05-06-2025,129273.53,8,NO,2.1,Rural
+PAT10122,Apollo Med,Bypass Surgery,Minor,09-11-2025,-226466.59,5,Yes,3.5,Urban
+PAT10939,Apollo Med,Cataract,Major,14-08-2023,187352.01,14,NO,1.2,urban
+PAT10754,CITY CARE,Knee Replacement,MINOR,11-11-2024,292011.33,3,No,2.2,urban
+PAT10966,city care,Appendectomy,MINOR,"Aug 09, 2023",136393.25,11,NO,3.4,urban
+PAT10724,city care,Cataract,MINOR,19-02-2025,67737.91,6,Yes,3.3,Urban
+PAT10052,City Care,Appendectomy,Minor,02-03-2022,89485.02,11,yes,3,Urban
+PAT10028,Green Valley Hosp,Bypass Surgery,Minor,"Mar 07, 2023",116219.15,5,NO,1.9,Urban
+PAT10151,CITY CARE,Knee Replacement,MINOR,"May 16, 2022",84725.15,9,Yes,2.5,Rural
+PAT10041,City Care,Bypass Surgery,major,"Jan 26, 2022",-152731.37,7,Yes,4.6,Urban
+PAT10976,City Care,Gallbladder Removal,MINOR,"Jun 22, 2022",4686.88,13,Yes,1.3,urban
+PAT10783,CITY CARE,Knee Replacement,Minor,"Apr 05, 2023",,13,NO,4.3,Urban
+PAT10890,CITY CARE,Bypass Surgery,major,28-01-2023,257709.86,9,No,2.7,Semi-Urban
+PAT10853,City Care,Gallbladder Removal,Major,05-31-2022,203037.23,13,NO,2.7,Rural
+PAT10315,City Care,Knee Replacement,Major,18-07-2022,281247.77,2,yes,1.1,Rural
+PAT10707,CITY CARE,Knee Replacement,major,13-07-2023,224318.02,6,NO,4.9,Urban
+PAT11427,CITY CARE,Bypass Surgery,major,16-06-2022,144516.32,2,Yes,1.5,Semi-Urban
+PAT11223,CITY CARE,Knee Replacement,Major,17-07-2022,-44013.86,9,NO,3.5,urban
+PAT11226,Green Valley Hosp,Cataract,Major,21-04-2022,-21282.34,10,NO,,urban
+PAT10561,city care,Gallbladder Removal,Major,26-08-2023,91591.13,4,Yes,,Semi-Urban
+PAT10542,Apollo Med,Appendectomy,Major,24-06-2024,180135.13,7,Yes,1.4,urban
+PAT11359,City Care,Knee Replacement,Minor,17-06-2023,57265.7,4,yes,1.5,Semi-Urban
+PAT10835,Green Valley Hosp,Appendectomy,Minor,18-03-2023,409043.81,12,yes,2.4,Urban
+PAT10219,city care,Bypass Surgery,major,26-09-2022,228324.63,6,NO,2.7,urban
+PAT11444,City Care,Appendectomy,Major,11-01-2024,153154.15,11,Yes,3.1,Rural
+PAT10628,CITY CARE,Gallbladder Removal,Major,10-21-2025,228985.71,14,No,2.1,Rural
+PAT10382,City Care,Cataract,Major,08-15-2023,55076.87,10,Yes,1.3,Rural
+PAT10961,Green Valley Hosp,Bypass Surgery,major,01-06-2024,-70584.11,9,NO,2.9,Rural
+PAT11098,Apollo Med,Gallbladder Removal,MINOR,06-26-2023,265539.6,10,Yes,4.7,Urban
+PAT11271,Apollo Med,Cataract,MINOR,24-07-2022,200988.89,7,No,,Rural
+PAT10291,city care,Appendectomy,Major,"Nov 26, 2024",31443.32,9,Yes,4.1,Rural
+PAT10968,city care,Cataract,Minor,07-05-2022,56420.96,5,NO,1.3,Rural
+PAT10753,City Care,Gallbladder Removal,major,14-02-2025,92163.54,6,NO,1.6,urban
+PAT11135,Apollo Med,Bypass Surgery,MINOR,24-12-2025,26919.71,4,NO,7.6,urban
+PAT10560,city care,Gallbladder Removal,Major,"Jun 23, 2025",75684.98,1,NO,4.6,Urban
+PAT10570,Green Valley Hosp,Gallbladder Removal,Minor,06-04-2025,229579.93,8,NO,1.7,Semi-Urban
+PAT10205,City Care,Cataract,Major,"Dec 06, 2022",166801.15,8,No,3.4,Rural
+PAT10952,Green Valley Hosp,Appendectomy,MINOR,25-01-2024,171863.85,13,NO,4.8,Semi-Urban
+PAT10963,city care,Bypass Surgery,major,"Oct 01, 2025",64470.27,3,Yes,6.3,Semi-Urban
+PAT10345,City Care,Bypass Surgery,MINOR,08-27-2025,244528.4,6,No,5.7,Semi-Urban
+PAT11173,Apollo Med,Cataract,Minor,02-03-2025,132258.34,11,Yes,1.9,urban
+PAT10803,Green Valley Hosp,Gallbladder Removal,Major,31-12-2024,154282.86,8,NO,1,urban
+PAT10758,City Care,Knee Replacement,Minor,12-03-2025,148446.53,4,No,3.3,Rural
+PAT11145,Apollo Med,Gallbladder Removal,major,28-11-2022,198203.01,4,yes,3.3,Semi-Urban
+PAT10982,Green Valley Hosp,Gallbladder Removal,MINOR,07-18-2025,110941.01,12,Yes,3.4,Semi-Urban
+PAT11116,city care,Gallbladder Removal,Minor,13-06-2022,88233.23,3,NO,4.9,Rural
+PAT10949,city care,Cataract,MINOR,14-01-2025,154475.07,14,NO,3.5,urban
+PAT10614,Apollo Med,Cataract,major,24-06-2025,185435.21,4,yes,2,urban
+PAT11065,City Care,Bypass Surgery,major,03-08-2025,177403.63,6,Yes,4.9,Rural
+PAT10004,Apollo Med,Knee Replacement,MINOR,18-11-2025,213625.63,2,NO,1.7,Rural
+PAT10023,City Care,Knee Replacement,MINOR,12-11-2025,,11,yes,3.5,urban
+PAT10301,CITY CARE,Knee Replacement,MINOR,06-22-2025,259531.17,10,NO,1.1,urban
+PAT10736,city care,Cataract,Major,11-09-2023,175017.74,13,Yes,3.6,Rural
+PAT10298,CITY CARE,Knee Replacement,major,"Dec 15, 2023",214320.84,2,NO,2.3,Urban
+PAT10049,City Care,Gallbladder Removal,major,21-10-2022,333637.56,13,yes,3.8,Rural
+PAT10273,City Care,Cataract,Major,02-15-2025,65387.75,9,Yes,2.8,Rural
+PAT10546,city care,Bypass Surgery,Major,29-08-2023,159174.65,11,NO,4,Semi-Urban
+PAT10780,city care,Gallbladder Removal,Major,"Apr 10, 2025",69591.48,7,NO,3.8,Semi-Urban
+PAT10925,Apollo Med,Bypass Surgery,Minor,"Feb 22, 2023",206279.87,11,yes,,Semi-Urban
+PAT11273,Apollo Med,Cataract,MINOR,04-28-2025,209228.02,4,No,1.5,Urban
+PAT11323,city care,Gallbladder Removal,Minor,24-07-2024,178174.88,9,No,4.7,Semi-Urban
+PAT10620,Green Valley Hosp,Knee Replacement,MINOR,"Sep 07, 2024",206490.59,2,No,4,urban
+PAT10027,City Care,Appendectomy,Major,03-12-2023,62223.76,5,NO,4.7,Rural
+PAT10893,city care,Cataract,Minor,"Dec 01, 2022",244836.13,5,yes,2.4,Urban
+PAT11272,City Care,Bypass Surgery,Major,"Aug 03, 2023",102156.41,3,Yes,4.4,urban
+PAT11252,Green Valley Hosp,Knee Replacement,major,12-01-2023,322469.47,9,NO,2.4,Rural
+PAT11072,CITY CARE,Cataract,major,05-15-2025,-203302.85,5,NO,1.8,urban
+PAT10578,CITY CARE,Cataract,Major,06-03-2023,171789.46,12,No,2.6,urban
+PAT10175,Green Valley Hosp,Knee Replacement,Minor,27-09-2022,139561.4,11,NO,4.2,Urban
+PAT10171,Apollo Med,Knee Replacement,major,"Dec 01, 2025",169522.16,12,No,2.1,Rural
+PAT10567,City Care,Bypass Surgery,MINOR,"Nov 14, 2025",201352.93,3,yes,,Urban
+PAT11000,Apollo Med,Knee Replacement,Major,"Aug 20, 2022",252213.01,11,No,3.3,Rural
+PAT11438,City Care,Gallbladder Removal,Minor,12-21-2025,,14,Yes,2.9,Rural
+PAT10802,Green Valley Hosp,Cataract,major,16-05-2022,37916.76,4,NO,4.4,Urban
+PAT10166,CITY CARE,Cataract,major,11-09-2023,170117.13,8,NO,4.7,Rural
+PAT10368,City Care,Gallbladder Removal,MINOR,22-07-2025,143254.62,5,yes,4.5,Semi-Urban
+PAT10463,Apollo Med,Knee Replacement,major,05-29-2023,,6,Yes,,Rural
+PAT11196,city care,Bypass Surgery,major,28-08-2024,189048.96,5,No,1.4,Urban
+PAT10787,Apollo Med,Cataract,MINOR,"Nov 04, 2025",259536.97,13,Yes,4.3,Semi-Urban
+PAT11364,city care,Knee Replacement,MINOR,13-09-2022,282298.07,11,NO,3.9,Semi-Urban
+PAT10692,CITY CARE,Appendectomy,Major,23-04-2025,169219.6,1,Yes,1.2,urban
+PAT10285,Apollo Med,Appendectomy,Major,"Mar 18, 2023",-12807.53,10,No,4.8,Urban
+PAT11261,Green Valley Hosp,Bypass Surgery,Minor,05-13-2022,155689.55,13,NO,4.4,Rural
+PAT10054,Green Valley Hosp,Appendectomy,major,"Aug 14, 2023",-2745.46,4,No,3.4,Urban
+PAT10117,city care,Gallbladder Removal,MINOR,"Oct 02, 2023",15878.56,7,Yes,2.7,Urban
+PAT10533,City Care,Appendectomy,Minor,"Jan 30, 2023",208368.33,4,No,7.2,Rural
+PAT10173,CITY CARE,Cataract,MINOR,09-11-2023,-7084.96,8,NO,4.4,Rural
+PAT10123,City Care,Gallbladder Removal,MINOR,"Aug 20, 2025",79790.91,6,NO,3.2,Semi-Urban
+PAT10883,CITY CARE,Knee Replacement,Major,03-23-2023,107774.6,7,NO,1.1,urban
+PAT11315,Green Valley Hosp,Appendectomy,MINOR,09-02-2022,254927.21,6,Yes,3.8,Urban
+PAT11233,City Care,Bypass Surgery,MINOR,"Oct 19, 2025",158851.95,10,Yes,2.9,urban
+PAT10010,City Care,Bypass Surgery,Minor,"Aug 08, 2024",123844.3,3,yes,2.2,urban
+PAT10729,City Care,Cataract,Minor,05-02-2024,,14,Yes,1.7,Urban
+PAT10541,CITY CARE,Knee Replacement,MINOR,"Feb 10, 2023",120290.2,9,yes,3.9,Urban
+PAT10239,Apollo Med,Gallbladder Removal,Minor,"Oct 14, 2025",139921.59,6,Yes,2.9,Rural
+PAT10548,city care,Knee Replacement,major,26-05-2024,226782.5,2,NO,1.9,urban
+PAT10162,City Care,Appendectomy,MINOR,10-01-2024,180153.61,13,NO,2,Urban
+PAT10395,Green Valley Hosp,Bypass Surgery,major,"Sep 10, 2022",209378.1,9,yes,4.3,Urban
+PAT11170,City Care,Cataract,MINOR,05-18-2022,,4,yes,4.2,Urban
+PAT10782,Apollo Med,Knee Replacement,major,28-12-2022,117540.4,3,NO,5.4,Urban
+PAT11396,City Care,Cataract,MINOR,02-07-2023,,5,Yes,3.3,Rural
+PAT10898,city care,Appendectomy,MINOR,25-08-2022,,10,No,1.7,Semi-Urban
+PAT10223,city care,Knee Replacement,MINOR,12-09-2022,127464.82,7,Yes,4,Semi-Urban
+PAT10160,Green Valley Hosp,Bypass Surgery,MINOR,15-04-2024,181154.29,12,No,2.6,Rural
+PAT11059,Apollo Med,Knee Replacement,Major,13-09-2023,241987.03,12,Yes,4.4,Urban
+PAT10100,City Care,Appendectomy,Major,"Sep 09, 2025",131556.01,14,No,1.3,Semi-Urban
+PAT11387,City Care,Gallbladder Removal,Major,"Aug 09, 2025",33915.82,10,No,1.2,Semi-Urban
+PAT10697,CITY CARE,Knee Replacement,Major,"Jul 31, 2025",236570.74,5,Yes,1.1,Semi-Urban
+PAT11134,city care,Appendectomy,MINOR,26-03-2022,100894.25,11,Yes,1.3,Urban
+PAT10723,City Care,Knee Replacement,MINOR,15-04-2025,166074.47,7,NO,2.8,Semi-Urban
+PAT10663,Apollo Med,Cataract,major,13-08-2022,306725.33,11,No,4.6,Rural
+PAT10655,City Care,Bypass Surgery,Minor,22-11-2024,168549.87,13,NO,6.3,Urban
+PAT11090,Apollo Med,Cataract,major,01-12-2025,109697.39,9,Yes,2,Urban
+PAT11048,City Care,Knee Replacement,MINOR,30-12-2024,243769.91,8,yes,3.7,Semi-Urban
+PAT10595,Green Valley Hosp,Bypass Surgery,major,01-24-2024,183411.78,7,No,1.3,Semi-Urban
+PAT10338,City Care,Cataract,Major,27-03-2025,275348.16,2,No,1.8,Rural
+PAT10369,city care,Appendectomy,Major,"Jul 21, 2025",157420.55,4,yes,1.3,Semi-Urban
+PAT10565,Green Valley Hosp,Cataract,major,"Aug 01, 2025",176144.38,10,No,1.1,Urban
+PAT11224,City Care,Gallbladder Removal,Minor,03-10-2023,-109607.78,1,No,3.4,Semi-Urban
+PAT11405,Apollo Med,Cataract,major,28-06-2025,168581.11,10,yes,4.9,Rural
+PAT10426,City Care,Knee Replacement,Major,02-02-2024,65241.75,6,NO,1.7,urban
+PAT10144,Green Valley Hosp,Cataract,Minor,29-10-2022,166107.2,2,Yes,3.7,Semi-Urban
+PAT10127,City Care,Cataract,Minor,"Aug 02, 2022",131893.55,14,yes,1.9,urban
+PAT10590,Apollo Med,Knee Replacement,Minor,03-27-2023,89110.2,3,Yes,3.7,Rural
+PAT10000,Green Valley Hosp,Knee Replacement,Major,"Nov 20, 2022",63149.55,13,No,3.8,urban
+PAT10760,Apollo Med,Gallbladder Removal,Major,07-02-2025,303043.28,13,NO,4.6,Rural
+PAT11267,Apollo Med,Knee Replacement,Major,22-05-2023,250707.77,7,No,2.2,Rural
+PAT10195,Green Valley Hosp,Appendectomy,Minor,04-12-2022,-278152.61,10,No,1.6,urban
+PAT10079,CITY CARE,Gallbladder Removal,MINOR,07-07-2024,141131.94,2,No,,Rural
+PAT10469,CITY CARE,Appendectomy,major,18-04-2024,175047.35,5,Yes,4.9,Urban
+PAT10490,City Care,Knee Replacement,MINOR,"May 27, 2025",92136.42,14,yes,4.9,Semi-Urban
+PAT11483,Apollo Med,Gallbladder Removal,Minor,28-03-2023,158578.28,12,yes,4.5,Urban
+PAT10446,Apollo Med,Appendectomy,major,04-03-2025,207452.04,4,Yes,2.6,Rural
+PAT10331,Apollo Med,Knee Replacement,Minor,"Mar 15, 2023",267474.8,5,NO,2.8,urban
+PAT11227,Apollo Med,Gallbladder Removal,major,"Aug 15, 2023",57199.28,12,No,3.5,Urban
+PAT10981,Green Valley Hosp,Appendectomy,major,03-04-2023,141593.85,3,yes,3.6,Urban
+PAT11488,city care,Bypass Surgery,MINOR,"Oct 31, 2022",130148.75,1,No,4.2,Rural
+PAT10393,Apollo Med,Cataract,Major,"Sep 15, 2025",-169100.85,14,No,1.4,Rural
+PAT11228,Apollo Med,Gallbladder Removal,MINOR,"Nov 30, 2025",46089.55,5,NO,4.7,Rural
+PAT10277,CITY CARE,Cataract,MINOR,26-02-2022,,8,NO,2.4,Rural
+PAT11045,Green Valley Hosp,Gallbladder Removal,major,10-05-2025,111574.84,8,yes,2.8,Urban
+PAT10091,Apollo Med,Gallbladder Removal,Major,08-08-2024,172686.46,ten,No,2.1,Semi-Urban
+PAT10170,City Care,Bypass Surgery,major,06-17-2022,136525.89,2,No,4.9,Urban
+PAT10272,city care,Cataract,Major,05-05-2023,201679.06,12,NO,2.3,urban
+PAT10858,Green Valley Hosp,Appendectomy,major,"Sep 27, 2024",-182228.08,10,NO,2.8,urban
+PAT10075,city care,Gallbladder Removal,Major,17-10-2024,212258.68,1,NO,3,urban
+PAT11039,City Care,Knee Replacement,Minor,09-05-2022,149047.8,7,Yes,4.1,Urban
+PAT10324,City Care,Bypass Surgery,Major,11-27-2025,293064.79,11,yes,3.9,Rural
+PAT11189,Green Valley Hosp,Gallbladder Removal,Minor,29-05-2025,72335.02,6,No,1.3,Urban
+PAT10042,Green Valley Hosp,Appendectomy,MINOR,26-03-2025,256938.98,11,Yes,3.5,Semi-Urban
+PAT10834,Apollo Med,Knee Replacement,Minor,"Jul 23, 2024",179628.74,3,yes,3.5,Semi-Urban
+PAT10681,CITY CARE,Gallbladder Removal,major,11-06-2025,187882.73,12,Yes,4.2,Semi-Urban
+PAT10865,CITY CARE,Knee Replacement,MINOR,02-09-2024,126219.05,3,Yes,1.1,urban
+PAT10056,CITY CARE,Gallbladder Removal,Minor,10-02-2025,251383.89,6,NO,5.3,Rural
+PAT11117,City Care,Gallbladder Removal,Major,13-09-2025,192409.51,12,No,4.8,Urban
+PAT10087,City Care,Knee Replacement,MINOR,07-10-2025,218226.4,1,Yes,3.7,Urban
+PAT10667,CITY CARE,Bypass Surgery,MINOR,06-30-2025,68931.65,5,Yes,3.7,urban
+PAT10107,Green Valley Hosp,Gallbladder Removal,Minor,15-01-2022,-200580.51,8,No,2.9,Urban
+PAT10876,Green Valley Hosp,Bypass Surgery,major,"Dec 08, 2022",110652.81,2,Yes,4,Rural
+PAT10536,City Care,Appendectomy,Major,07-24-2024,57217.29,11,Yes,3.2,Semi-Urban
+PAT10236,Apollo Med,Appendectomy,MINOR,"May 15, 2024",244461.53,7,No,5.1,Semi-Urban
+PAT10711,CITY CARE,Appendectomy,Minor,25-08-2022,208150.44,9,NO,3.1,urban
+PAT10498,Green Valley Hosp,Cataract,Minor,26-11-2024,201169.8,7,NO,6.9,Semi-Urban
+PAT10971,CITY CARE,Gallbladder Removal,Minor,05-04-2025,2895.71,9,Yes,,Rural
+PAT11313,City Care,Gallbladder Removal,major,09-06-2023,153192.76,7,Yes,5.5,Urban
+PAT11344,CITY CARE,Cataract,Major,11-10-2022,267882.09,14,yes,5.5,Urban
+PAT10357,City Care,Bypass Surgery,MINOR,07-09-2025,55685.04,11,yes,3.7,Urban
+PAT10269,CITY CARE,Appendectomy,Minor,06-04-2023,109617.8,12,No,2.3,urban
+PAT10461,city care,Knee Replacement,MINOR,11-05-2025,138994.37,13,yes,,Urban
+PAT10074,CITY CARE,Knee Replacement,major,17-07-2024,249340.6,13,No,2.7,Rural
+PAT10059,Apollo Med,Cataract,MINOR,09-01-2024,161464.62,4,NO,4.6,urban
+PAT10404,Green Valley Hosp,Appendectomy,Minor,28-05-2025,137700.88,2,NO,2.2,urban
+PAT10286,City Care,Appendectomy,MINOR,26-06-2022,32930.59,4,Yes,1.1,Rural
+PAT10492,City Care,Appendectomy,Minor,16-10-2025,199622.19,14,NO,4.6,urban
+PAT10571,city care,Gallbladder Removal,Minor,02-19-2024,126061.86,11,No,1.2,Semi-Urban
+PAT11353,city care,Bypass Surgery,Major,"Sep 28, 2022",112373.58,4,No,2.1,urban
+PAT11253,Apollo Med,Appendectomy,Major,21-12-2024,57319.25,14,No,2.2,Semi-Urban
+PAT11083,Green Valley Hosp,Knee Replacement,major,02-27-2023,112634.4,5,Yes,4.4,Rural
+PAT11408,CITY CARE,Knee Replacement,Major,07-11-2023,145006.68,2,yes,3.6,urban
+PAT10739,city care,Knee Replacement,Major,03-01-2022,155366.01,3,NO,3.9,Semi-Urban
+PAT10706,Apollo Med,Appendectomy,Minor,14-12-2025,175496.9,9,yes,,Semi-Urban
+PAT10011,city care,Bypass Surgery,Major,03-10-2023,125343.26,12,NO,4,Semi-Urban
+PAT11440,city care,Bypass Surgery,major,25-04-2025,168752.38,12,yes,7.1,Semi-Urban
+PAT10933,Green Valley Hosp,Knee Replacement,Major,05-09-2023,36994.1,10,No,1.1,Urban
+PAT10792,City Care,Bypass Surgery,MINOR,24-12-2022,105676.15,6,NO,4.3,Urban
+PAT10227,CITY CARE,Appendectomy,major,10-22-2025,244096.02,8,yes,2.6,Rural
+PAT11470,CITY CARE,Knee Replacement,major,11-07-2025,72137.39,10,NO,3.5,Semi-Urban
+PAT11276,city care,Bypass Surgery,Major,20-08-2025,37137.31,14,Yes,3.2,urban
+PAT10026,city care,Knee Replacement,major,"Mar 05, 2024",242976.32,14,NO,1.9,Semi-Urban
+PAT10159,Green Valley Hosp,Appendectomy,Minor,20-05-2022,166554.2,ten,yes,3.2,Rural
+PAT10863,City Care,Gallbladder Removal,MINOR,18-12-2025,221677.33,7,Yes,1.7,Urban
+PAT10527,city care,Gallbladder Removal,MINOR,"Aug 01, 2022",117159.16,13,Yes,4.3,urban
+PAT11175,City Care,Appendectomy,major,"Jan 23, 2022",254738.68,8,No,4,Semi-Urban
+PAT11494,Green Valley Hosp,Knee Replacement,major,08-09-2025,156892.14,10,yes,1.6,Rural
+PAT10242,City Care,Knee Replacement,MINOR,13-11-2024,192120.61,2,NO,,Semi-Urban
+PAT10727,Green Valley Hosp,Gallbladder Removal,major,04-04-2023,218057.65,12,yes,3.8,Rural
+PAT11192,Green Valley Hosp,Bypass Surgery,MINOR,12-10-2022,114067.83,11,Yes,,Urban
+PAT11241,Green Valley Hosp,Appendectomy,Major,08-10-2022,93095.17,11,NO,2.7,Urban
+PAT11297,Apollo Med,Cataract,Major,12-03-2023,160047.6,3,Yes,4.1,Urban
+PAT11453,Green Valley Hosp,Cataract,MINOR,10-12-2023,245659.73,13,yes,4.8,Semi-Urban
+PAT10877,CITY CARE,Cataract,Minor,25-12-2025,92457.06,4,yes,2.8,Semi-Urban
+PAT10470,CITY CARE,Knee Replacement,Major,09-12-2025,174497.15,10,Yes,2,urban
+PAT10379,Apollo Med,Gallbladder Removal,Major,25-05-2025,89202.02,12,Yes,4.8,Semi-Urban
+PAT10397,city care,Cataract,MINOR,13-02-2023,133195.49,7,No,7.2,urban
+PAT10071,city care,Appendectomy,Minor,07-03-2025,149521.13,2,No,2.2,urban
+PAT11436,City Care,Appendectomy,Major,"Nov 25, 2024",64896.1,12,Yes,2.8,Rural
+PAT10987,CITY CARE,Appendectomy,Major,19-06-2025,11394.62,14,NO,2.8,Semi-Urban
+PAT10960,Green Valley Hosp,Appendectomy,Major,09-05-2022,140633.92,12,Yes,3.5,urban
+PAT10505,city care,Gallbladder Removal,MINOR,01-12-2023,131571.68,2,NO,,Semi-Urban
+PAT11387,City Care,Gallbladder Removal,Major,"Aug 09, 2025",33915.82,10,No,1.2,Semi-Urban
+PAT11490,Green Valley Hosp,Gallbladder Removal,Major,01-20-2025,251783.39,1,yes,4.2,Rural
+PAT10211,Apollo Med,Gallbladder Removal,MINOR,"Sep 25, 2022",46638.66,7,NO,1.8,Semi-Urban
+PAT11209,CITY CARE,Cataract,Minor,"Mar 04, 2023",-103007.82,6,yes,1.6,Semi-Urban
+PAT10972,City Care,Bypass Surgery,Major,11-14-2025,107355.39,13,yes,2.5,Urban
+PAT11347,city care,Knee Replacement,Major,03-02-2025,133606.66,14,yes,3.8,Urban
+PAT10619,CITY CARE,Gallbladder Removal,major,"Oct 02, 2024",86520.66,13,Yes,2.5,Semi-Urban
+PAT11284,Green Valley Hosp,Appendectomy,Minor,"Jul 19, 2025",148403.02,13,yes,4.5,Rural
+PAT10353,Apollo Med,Appendectomy,major,21-02-2022,138127.57,1,NO,2.8,urban
+PAT11481,City Care,Bypass Surgery,major,13-10-2025,129143.66,9,Yes,5.9,Urban
+PAT10479,city care,Knee Replacement,MINOR,10-03-2024,211932.58,7,Yes,4,Urban
+PAT10811,city care,Bypass Surgery,MINOR,21-10-2022,128438.49,12,yes,6,Semi-Urban
+PAT11205,Green Valley Hosp,Knee Replacement,major,"Aug 17, 2023",152177.85,4,NO,1.5,urban
+PAT10991,Apollo Med,Cataract,Minor,06-11-2022,222555.23,5,NO,1.4,Rural
+PAT10513,Green Valley Hosp,Gallbladder Removal,major,21-06-2023,108477.26,9,NO,4.7,urban
+PAT10482,Green Valley Hosp,Gallbladder Removal,Minor,"Feb 28, 2024",,11,Yes,4,urban
+PAT11121,Apollo Med,Cataract,Major,04-14-2025,138931.51,14,NO,3.4,Rural
+PAT11049,Apollo Med,Appendectomy,MINOR,"May 05, 2023",50163.61,11,yes,2.8,Rural
+PAT10354,Apollo Med,Cataract,major,"Nov 10, 2025",109181.39,12,No,2.7,Rural
+PAT10148,Apollo Med,Knee Replacement,Major,19-05-2023,266317.52,5,NO,,urban
+PAT10309,Green Valley Hosp,Appendectomy,Minor,04-05-2024,177527.56,3,Yes,3.9,Urban
+PAT10948,Apollo Med,Knee Replacement,major,"Jan 12, 2022",211197.67,9,Yes,,urban
+PAT10854,Apollo Med,Gallbladder Removal,MINOR,10-09-2023,183440.3,3,NO,7.4,Urban
+PAT11012,Apollo Med,Gallbladder Removal,major,28-03-2023,157757.09,2,NO,2.4,Semi-Urban
+PAT10487,City Care,Appendectomy,Minor,19-05-2025,55455.25,14,No,2.4,urban
+PAT11146,Apollo Med,Knee Replacement,major,"Sep 23, 2022",,11,Yes,2.6,Semi-Urban
+PAT10645,Apollo Med,Bypass Surgery,MINOR,31-01-2024,149058.89,14,Yes,1.8,Urban
+PAT10894,Apollo Med,Knee Replacement,major,11-07-2025,133985.62,6,No,3.4,urban
+PAT10801,city care,Appendectomy,major,23-10-2025,99419.14,8,No,,Urban
+PAT10363,City Care,Bypass Surgery,MINOR,"Sep 10, 2024",97038.19,6,NO,5,Semi-Urban
+PAT11104,Green Valley Hosp,Knee Replacement,MINOR,16-03-2024,58144.42,2,yes,3.9,urban
+PAT10911,city care,Bypass Surgery,major,"Apr 25, 2023",84900.27,8,No,3.2,Semi-Urban
+PAT11206,CITY CARE,Cataract,Major,21-07-2022,132927.17,2,yes,1,Urban
+PAT11169,City Care,Knee Replacement,Major,"Jun 14, 2024",216052.62,11,Yes,1.5,Rural
+PAT10688,CITY CARE,Knee Replacement,Minor,12-26-2023,112822.49,8,yes,2.4,Semi-Urban
+PAT11258,Apollo Med,Appendectomy,MINOR,03-25-2024,-162540.6,7,No,3,Semi-Urban
+PAT10864,CITY CARE,Knee Replacement,major,"Nov 16, 2022",193091.64,6,yes,4.7,Urban
+PAT11250,City Care,Bypass Surgery,MINOR,27-08-2024,102836.82,13,yes,,urban
+PAT10308,CITY CARE,Knee Replacement,MINOR,30-01-2024,183126.96,12,Yes,1.4,Semi-Urban
+PAT10237,City Care,Appendectomy,MINOR,"Aug 06, 2025",133654.7,6,NO,2.1,Urban
+PAT11460,city care,Bypass Surgery,Minor,23-05-2023,78341.38,ten,Yes,1.4,Urban
+PAT10094,City Care,Knee Replacement,Minor,26-11-2025,130254.74,9,NO,7.9,Rural
+PAT10856,Green Valley Hosp,Appendectomy,MINOR,21-01-2025,136112.66,8,NO,7.9,urban
+PAT11017,CITY CARE,Cataract,MINOR,24-03-2024,34746.08,6,yes,1.8,Urban
+PAT10063,Green Valley Hosp,Gallbladder Removal,Minor,03-17-2024,143873.31,5,yes,2.9,urban
+PAT10365,Apollo Med,Appendectomy,major,10-22-2025,,9,NO,1.6,urban
+PAT10641,CITY CARE,Gallbladder Removal,Minor,10-06-2022,320721.29,8,NO,2.3,Semi-Urban
+PAT11437,CITY CARE,Cataract,MINOR,"Oct 05, 2024",88011.72,7,yes,3.8,Semi-Urban
+PAT11434,CITY CARE,Knee Replacement,Major,07-05-2023,207817.12,1,Yes,3.4,Semi-Urban
+PAT11102,Green Valley Hosp,Cataract,Major,"Aug 24, 2024",97080.8,3,Yes,3,urban
+PAT10621,Apollo Med,Bypass Surgery,major,"Oct 07, 2025",202363.22,11,Yes,2.1,urban
+PAT10969,CITY CARE,Appendectomy,major,20-04-2022,255637.75,9,Yes,2.1,urban
+PAT10923,city care,Knee Replacement,Major,03-10-2022,209883.32,3,No,1.4,Urban
+PAT11191,City Care,Appendectomy,MINOR,"Apr 05, 2024",233804.5,14,NO,4.3,Semi-Urban
+PAT11461,Green Valley Hosp,Bypass Surgery,Major,02-02-2022,115360.95,12,No,3.6,urban
+PAT11357,CITY CARE,Bypass Surgery,major,"Feb 17, 2024",71235.06,14,NO,1.6,Rural
+PAT11259,City Care,Appendectomy,major,24-11-2025,227612.33,7,Yes,,Semi-Urban
+PAT11332,CITY CARE,Gallbladder Removal,major,09-28-2024,177414.52,14,yes,1.2,Rural
+PAT10709,CITY CARE,Cataract,Minor,03-03-2023,,11,No,4.4,Rural
+PAT11199,Apollo Med,Knee Replacement,Major,"Apr 23, 2025",186021.49,2,No,2.9,urban
+PAT10759,City Care,Cataract,MINOR,05-26-2023,95690.87,9,No,2.9,Rural
+PAT10954,City Care,Gallbladder Removal,MINOR,04-05-2023,165842.29,14,yes,1.8,Semi-Urban
+PAT10284,Green Valley Hosp,Appendectomy,MINOR,"Nov 02, 2022",87807.73,2,yes,3.7,Urban
+PAT10873,CITY CARE,Gallbladder Removal,Minor,08-05-2024,124805.12,7,NO,1.7,Semi-Urban
+PAT10866,city care,Cataract,Minor,23-10-2023,83539.03,8,NO,5.8,Semi-Urban
+PAT11497,city care,Gallbladder Removal,major,11-15-2025,48630.54,12,yes,2,Urban
+PAT10690,Green Valley Hosp,Appendectomy,Major,23-08-2022,167505.84,14,No,3.6,Rural
+PAT11148,city care,Gallbladder Removal,Major,14-12-2023,,7,yes,1.3,Semi-Urban
+PAT10956,City Care,Bypass Surgery,Minor,04-11-2024,203106.18,12,yes,3.5,Semi-Urban
+PAT10335,Apollo Med,Appendectomy,Major,"Jul 28, 2025",201269.4,13,No,2.1,Semi-Urban
+PAT11399,CITY CARE,Knee Replacement,Minor,12-14-2022,198017.81,14,No,,Urban
+PAT10202,City Care,Knee Replacement,MINOR,07-17-2024,228917.92,1,yes,3.1,Rural
+PAT10789,Apollo Med,Knee Replacement,MINOR,29-11-2023,121731.04,6,Yes,4.2,Rural
+PAT11352,city care,Cataract,Minor,"Jul 22, 2023",227630.56,7,NO,3.7,urban
+PAT10957,city care,Gallbladder Removal,Major,"Oct 01, 2022",86427.76,3,No,,Rural
+PAT10770,CITY CARE,Gallbladder Removal,Major,06-25-2024,124912.4,12,NO,1.9,Semi-Urban
+PAT11131,Apollo Med,Cataract,Minor,12-01-2024,102180.08,2,No,3.9,Semi-Urban
+PAT10232,City Care,Appendectomy,Minor,"Oct 14, 2025",140133.29,12,NO,1,Urban
+PAT10662,Apollo Med,Bypass Surgery,major,01-10-2024,192954.2,2,NO,2.6,Rural
+PAT11129,City Care,Cataract,major,10-06-2024,155711.58,5,Yes,4.8,Semi-Urban
+PAT10341,City Care,Cataract,major,03-14-2022,12364.62,14,NO,2.1,Urban
+PAT10908,City Care,Appendectomy,Minor,06-01-2025,,6,NO,1.3,urban
+PAT10254,CITY CARE,Appendectomy,MINOR,03-18-2024,175214.05,13,Yes,3.2,Rural
+PAT11224,City Care,Gallbladder Removal,Minor,03-10-2023,-109607.78,1,No,3.4,Semi-Urban
+PAT10082,CITY CARE,Appendectomy,MINOR,"Jul 08, 2023",,6,yes,1.3,Rural
+PAT10677,Apollo Med,Cataract,Major,07-04-2024,-183023.63,4,yes,2.8,urban
+PAT10675,Apollo Med,Gallbladder Removal,major,14-02-2023,170472.23,9,Yes,1.5,Semi-Urban
+PAT11052,city care,Appendectomy,MINOR,29-11-2023,-53958.06,7,yes,3.4,Semi-Urban
+PAT10631,Apollo Med,Bypass Surgery,MINOR,10-11-2023,185466.43,3,NO,1.5,Semi-Urban
+PAT10664,CITY CARE,Gallbladder Removal,major,15-09-2023,232805.24,9,No,4,Rural
+PAT11404,Green Valley Hosp,Gallbladder Removal,Major,15-06-2023,168763.48,11,yes,1.4,Rural
+PAT11187,Apollo Med,Appendectomy,major,24-08-2022,191025.12,4,NO,2,urban
+PAT10378,city care,Knee Replacement,Minor,"Jul 09, 2024",157622.27,8,NO,2.7,Rural
+PAT10768,City Care,Bypass Surgery,MINOR,03-04-2024,218244.25,4,NO,4.9,urban
+PAT11331,City Care,Appendectomy,Major,26-10-2024,,ten,Yes,2.7,Rural
+PAT10121,Green Valley Hosp,Gallbladder Removal,Major,11-06-2023,-8386.5,5,NO,,Rural
+PAT11198,City Care,Bypass Surgery,MINOR,23-06-2025,62082.42,9,NO,3,Rural
+PAT10465,City Care,Knee Replacement,major,14-06-2023,206903.07,6,Yes,2.1,Rural
+PAT10674,city care,Cataract,major,19-04-2023,-151365.93,8,NO,1.4,Semi-Urban
+PAT10803,Green Valley Hosp,Gallbladder Removal,Major,31-12-2024,154282.86,8,NO,1,urban
+PAT10919,CITY CARE,Cataract,major,"Dec 25, 2024",201266.9,ten,NO,4.8,Urban
+PAT10050,Apollo Med,Gallbladder Removal,major,30-06-2022,125161.42,8,Yes,4.2,urban
+PAT10260,Green Valley Hosp,Appendectomy,major,"Jul 28, 2024",55943.28,7,No,3.6,Semi-Urban
+PAT10693,CITY CARE,Appendectomy,MINOR,11-06-2025,,3,No,1.7,Rural
+PAT10921,CITY CARE,Appendectomy,major,03-11-2024,100221.43,7,Yes,2.1,Rural
+PAT10506,city care,Gallbladder Removal,major,07-03-2023,296360.11,11,NO,5.7,Urban
+PAT10217,CITY CARE,Knee Replacement,Minor,08-30-2024,256996.31,8,NO,1.6,Urban
+PAT10389,Green Valley Hosp,Appendectomy,Minor,14-01-2023,154683.02,2,Yes,,Urban
+PAT10425,city care,Cataract,Minor,"Jun 11, 2025",185675.94,9,Yes,2.9,Semi-Urban
+PAT11456,Apollo Med,Appendectomy,major,"Nov 22, 2024",194349.29,6,No,1.7,urban
+PAT11475,CITY CARE,Cataract,Minor,"Mar 24, 2023",163265.78,5,Yes,2.3,Semi-Urban
+PAT10329,Green Valley Hosp,Bypass Surgery,major,07-11-2023,49058.4,3,No,1.1,Rural
+PAT10349,Apollo Med,Gallbladder Removal,MINOR,01-12-2024,106170.73,7,yes,2.5,Rural
+PAT10022,CITY CARE,Bypass Surgery,Major,15-03-2022,148097.88,7,yes,1.4,Rural
+PAT10034,City Care,Appendectomy,major,29-11-2022,186109.76,8,NO,3.6,Semi-Urban
+PAT10821,City Care,Cataract,Major,17-10-2024,153966.98,5,No,2.1,Rural
+PAT10370,CITY CARE,Appendectomy,MINOR,13-06-2024,94635.79,8,No,,Semi-Urban
+PAT10287,Apollo Med,Knee Replacement,Major,05-16-2023,84022.23,6,No,1.9,Urban
+PAT10183,Green Valley Hosp,Knee Replacement,Minor,26-06-2023,152063.7,5,No,1.2,Rural
+PAT11244,CITY CARE,Appendectomy,Minor,06-11-2025,193646.14,4,NO,1,urban
+PAT10532,Green Valley Hosp,Appendectomy,Major,05-04-2023,97402.71,2,NO,2.2,Urban
+PAT11420,CITY CARE,Gallbladder Removal,Minor,09-03-2022,298432.5,14,No,4.1,urban
+PAT11174,city care,Cataract,Major,"Mar 25, 2025",148255.66,7,NO,1.7,Urban
+PAT11464,Apollo Med,Knee Replacement,major,08-03-2023,160337.38,14,NO,2.3,Semi-Urban
+PAT10740,city care,Gallbladder Removal,Major,17-07-2024,213644.05,8,No,3.9,Urban
+PAT11260,Apollo Med,Knee Replacement,MINOR,"Mar 25, 2023",53269.48,13,Yes,3.4,Urban
+PAT10006,city care,Cataract,major,23-09-2023,,14,No,4.4,Urban
+PAT10941,City Care,Knee Replacement,major,21-04-2024,144182.88,1,Yes,2.3,urban
+PAT10581,Green Valley Hosp,Knee Replacement,MINOR,"Jul 13, 2022",134109.84,9,NO,,Urban
+PAT10904,Apollo Med,Cataract,Minor,"Oct 31, 2025",209976.61,6,yes,4.9,Rural
+PAT11164,city care,Gallbladder Removal,major,02-06-2023,154937.82,1,NO,4.9,Semi-Urban
+PAT11373,City Care,Gallbladder Removal,MINOR,"May 12, 2024",300506.86,1,No,4.9,urban
+PAT10364,CITY CARE,Appendectomy,major,08-07-2025,150759.91,12,No,2.1,Rural
+PAT10192,city care,Appendectomy,major,"Jul 26, 2024",128273.3,10,No,4.2,urban
+PAT10181,city care,Appendectomy,Minor,10-02-2024,63218.5,12,NO,,urban
+PAT10214,City Care,Knee Replacement,Minor,19-03-2025,170736.44,8,No,1.5,Rural
+PAT10485,City Care,Appendectomy,major,"May 18, 2024",248293.47,1,Yes,2.9,Rural
+PAT10406,Green Valley Hosp,Gallbladder Removal,major,25-10-2023,106848.79,9,yes,2.1,Urban
+PAT10648,CITY CARE,Appendectomy,major,06-17-2025,44300.93,14,NO,4.6,urban
+PAT11477,city care,Knee Replacement,MINOR,04-10-2024,225657.64,10,NO,3.3,Semi-Urban
+PAT10358,City Care,Appendectomy,Minor,08-20-2025,195389.43,11,Yes,,urban
+PAT10559,city care,Appendectomy,Major,"Oct 07, 2025",190391.4,4,No,3.3,Semi-Urban
+PAT10416,City Care,Cataract,Minor,04-05-2022,,1,No,3,urban
+PAT10872,Green Valley Hosp,Gallbladder Removal,Major,03-01-2022,206359.61,1,No,3.1,Rural
+PAT11184,Green Valley Hosp,Appendectomy,Minor,15-12-2023,101321.95,4,yes,4.6,Urban
+PAT11285,CITY CARE,Bypass Surgery,major,"Jul 05, 2023",275061.78,12,No,2.9,urban
+PAT10774,Green Valley Hosp,Knee Replacement,Minor,07-12-2025,165999.83,11,Yes,4.3,urban
+PAT10430,City Care,Cataract,Minor,07-20-2023,,9,yes,2.1,Semi-Urban
+PAT10447,Apollo Med,Cataract,Minor,23-12-2024,,11,yes,2.2,Semi-Urban
+PAT10101,Green Valley Hosp,Bypass Surgery,Major,11-09-2022,153679.85,3,Yes,1.3,Semi-Urban
+PAT11473,city care,Appendectomy,major,24-02-2024,172428.54,8,No,6,Semi-Urban
+PAT10207,Green Valley Hosp,Appendectomy,major,11-10-2022,226037.63,4,No,2.8,Rural
+PAT10788,Green Valley Hosp,Knee Replacement,Minor,11-05-2025,,9,yes,2.8,urban
+PAT11423,City Care,Gallbladder Removal,MINOR,04-03-2023,185583.75,7,No,4,Rural
+PAT10288,Apollo Med,Bypass Surgery,MINOR,"Feb 12, 2025",282497.75,10,yes,2.6,urban
+PAT11366,CITY CARE,Gallbladder Removal,major,01-04-2025,-181546.82,2,No,3.1,Semi-Urban
+PAT10844,CITY CARE,Cataract,MINOR,28-02-2024,13808.61,14,No,3,Rural
+PAT11452,city care,Bypass Surgery,Minor,13-07-2025,234992.63,2,NO,3.2,Semi-Urban
+PAT10916,city care,Cataract,major,08-13-2025,206476.59,13,NO,1.5,Rural
+PAT11158,Green Valley Hosp,Appendectomy,Major,04-29-2023,230255.83,2,No,6.8,urban
+PAT11400,Green Valley Hosp,Cataract,major,"May 04, 2022",144737.82,5,Yes,3.7,Rural
+PAT10804,CITY CARE,Knee Replacement,MINOR,"Oct 23, 2025",207980.14,1,NO,3,Urban
+PAT10964,CITY CARE,Knee Replacement,Major,29-04-2022,125917.54,9,Yes,2.3,Urban
+PAT11412,Green Valley Hosp,Bypass Surgery,Major,"Feb 22, 2022",233493.78,6,Yes,4.5,Urban
+PAT11172,CITY CARE,Knee Replacement,major,20-03-2023,95834.46,2,No,4.1,Rural
+PAT10253,Green Valley Hosp,Knee Replacement,MINOR,12-11-2025,-165318.59,11,NO,3.3,Semi-Urban
+PAT11335,Apollo Med,Bypass Surgery,Major,23-06-2025,12612.65,5,Yes,2.9,Semi-Urban
+PAT10936,Apollo Med,Gallbladder Removal,MINOR,21-09-2025,194947.44,4,Yes,2.2,Urban
+PAT10455,City Care,Cataract,Major,"May 24, 2024",162752.96,9,No,4.8,urban
+PAT10538,Apollo Med,Knee Replacement,MINOR,15-05-2024,238936.14,2,No,4.5,Rural
+PAT10874,city care,Knee Replacement,Major,26-09-2022,99679.02,2,Yes,3.5,Rural
+PAT10268,Green Valley Hosp,Bypass Surgery,Major,12-07-2023,231517.01,10,yes,5.9,Semi-Urban
+PAT11087,city care,Knee Replacement,Major,03-17-2025,169980.67,6,NO,1.4,Semi-Urban
+PAT10765,City Care,Gallbladder Removal,MINOR,09-05-2023,173412.24,6,yes,1.9,Semi-Urban
+PAT10545,CITY CARE,Cataract,Major,12-06-2022,138761.91,6,Yes,2.9,Urban
+PAT11192,Green Valley Hosp,Bypass Surgery,MINOR,12-10-2022,114067.83,11,Yes,,Urban
+PAT11462,Green Valley Hosp,Bypass Surgery,Minor,"Apr 06, 2023",91608.29,3,No,1.1,Rural
+PAT10118,Green Valley Hosp,Cataract,MINOR,07-11-2023,111440.3,3,NO,6.1,Urban
+PAT10413,Apollo Med,Bypass Surgery,Minor,19-09-2025,75050.99,11,No,4.9,Urban
+PAT11447,city care,Cataract,major,"Jan 24, 2024",290003.46,12,Yes,2.2,Rural
+PAT10174,Green Valley Hosp,Bypass Surgery,major,03-03-2023,-70919.68,4,Yes,4.1,Urban
+PAT11303,City Care,Cataract,Major,"Feb 19, 2023",-166114.03,9,No,3.6,Rural
+PAT10400,CITY CARE,Knee Replacement,MINOR,10-05-2023,118201.2,3,Yes,2,Rural
+PAT11229,city care,Gallbladder Removal,Minor,08-11-2025,88833.76,11,NO,3.2,urban
+PAT10093,city care,Cataract,Major,26-02-2025,-25777.79,13,Yes,2.2,Urban
+PAT11185,Green Valley Hosp,Cataract,major,"Dec 24, 2023",156214.22,10,Yes,4.7,Rural
+PAT11007,Green Valley Hosp,Knee Replacement,MINOR,05-30-2024,169341.38,2,yes,1.6,Rural
+PAT10311,Green Valley Hosp,Knee Replacement,major,02-08-2022,190998.59,12,yes,3.7,Urban
+PAT10518,CITY CARE,Cataract,MINOR,04-09-2023,161347.64,1,NO,4.4,Rural
+PAT11330,City Care,Gallbladder Removal,major,15-07-2025,-226013.01,6,NO,3.1,urban
+PAT10153,Apollo Med,Bypass Surgery,MINOR,07-01-2023,203879.3,6,Yes,,Rural
+PAT11140,CITY CARE,Knee Replacement,Major,11-01-2022,161543.36,5,yes,3,Semi-Urban
+PAT10920,Apollo Med,Bypass Surgery,Major,12-17-2024,-11904.04,5,No,4.5,Urban
+PAT11478,CITY CARE,Knee Replacement,MINOR,"May 16, 2025",110203.61,4,No,1.9,Urban
+PAT10443,Green Valley Hosp,Knee Replacement,MINOR,"May 08, 2024",-4541.52,11,No,2.2,Rural
+PAT11237,City Care,Bypass Surgery,Minor,20-04-2023,174408.39,6,yes,,Urban
+PAT11084,city care,Appendectomy,Major,11-08-2024,49925.52,11,No,4.4,Semi-Urban
+PAT10547,City Care,Gallbladder Removal,Major,02-04-2023,,1,Yes,5.3,Semi-Urban
+PAT11047,CITY CARE,Appendectomy,Minor,01-08-2024,139327.8,5,No,5.3,urban
+PAT11054,Apollo Med,Gallbladder Removal,Minor,18-07-2024,106419.46,4,NO,2.2,Rural
+PAT10225,CITY CARE,Appendectomy,major,21-01-2025,,6,Yes,5,urban
+PAT11024,city care,Bypass Surgery,Major,13-01-2022,,2,Yes,1.8,urban
+PAT11322,city care,Cataract,MINOR,29-08-2023,173148.82,13,No,6.6,Rural
+PAT10713,Apollo Med,Cataract,Major,05-22-2025,183514.63,8,Yes,5,Rural
+PAT10435,CITY CARE,Gallbladder Removal,Major,03-24-2024,287746.18,14,No,4.9,Semi-Urban
+PAT10179,Green Valley Hosp,Knee Replacement,Major,22-10-2022,183833.44,6,yes,1.4,Rural
+PAT11429,City Care,Bypass Surgery,Minor,10-06-2022,213387.45,11,No,3.1,Semi-Urban
+PAT11139,City Care,Gallbladder Removal,MINOR,03-22-2024,149840.14,1,Yes,3.1,Urban
+PAT10508,Green Valley Hosp,Cataract,Major,"Nov 14, 2025",206372.28,5,Yes,1.1,Rural
+PAT10032,city care,Appendectomy,Minor,10-11-2022,35863.97,11,Yes,3.1,Semi-Urban
+PAT11309,CITY CARE,Cataract,MINOR,30-05-2024,223564.52,13,Yes,2.1,urban
+PAT10038,CITY CARE,Cataract,Major,04-12-2022,98201.88,4,yes,3.2,urban
+PAT10024,City Care,Bypass Surgery,major,03-07-2024,251401.43,7,No,2.1,Semi-Urban
+PAT10029,city care,Knee Replacement,Minor,10-29-2022,230937.64,4,No,2.6,Rural
+PAT10199,CITY CARE,Cataract,Major,27-03-2025,-188928.47,13,yes,2.3,urban
+PAT10832,CITY CARE,Bypass Surgery,major,09-27-2024,43135.68,4,NO,3.5,Rural
+PAT11240,city care,Gallbladder Removal,MINOR,"Feb 18, 2024",215211.24,3,yes,1,urban
+PAT10180,Apollo Med,Gallbladder Removal,Major,05-06-2022,94916.12,9,No,2.8,urban
+PAT10823,Green Valley Hosp,Gallbladder Removal,major,02-08-2023,193670.23,10,NO,5,urban
+PAT11348,Apollo Med,Gallbladder Removal,major,08-14-2025,,2,Yes,1.8,Semi-Urban
+PAT10264,CITY CARE,Bypass Surgery,MINOR,04-08-2023,240924.51,5,Yes,3.2,Semi-Urban
+PAT10126,Green Valley Hosp,Gallbladder Removal,major,09-17-2025,45504.92,6,No,4.5,Urban
+PAT11179,city care,Knee Replacement,major,"Dec 14, 2025",172710.56,8,yes,7.2,urban
+PAT10719,Green Valley Hosp,Appendectomy,Major,11-05-2025,155730.96,1,No,2.6,Urban
+PAT10295,Green Valley Hosp,Cataract,major,03-11-2023,194556.2,14,Yes,4.3,urban
+PAT10794,Apollo Med,Cataract,Minor,"Jul 14, 2023",132665.06,ten,NO,1.1,Semi-Urban
+PAT10652,City Care,Cataract,Major,"Apr 20, 2023",168562.96,3,yes,1.1,Rural
+PAT10660,CITY CARE,Bypass Surgery,Minor,13-08-2023,231249.76,5,yes,3.6,Semi-Urban
+PAT11308,Apollo Med,Cataract,major,"Mar 27, 2023",212154.58,11,NO,5,Rural
+PAT10105,City Care,Gallbladder Removal,major,05-15-2024,140050.44,9,No,3.3,urban
+PAT11095,city care,Knee Replacement,Minor,09-27-2022,167818.58,8,Yes,1.2,Rural
+PAT10347,City Care,Cataract,Major,11-22-2023,107558.93,11,No,2.7,Urban
+PAT10745,CITY CARE,Gallbladder Removal,Minor,12-08-2023,108091.2,12,NO,5.6,Semi-Urban
+PAT10922,city care,Gallbladder Removal,Major,"Jan 16, 2025",163158.42,13,No,1.3,Rural
+PAT10419,City Care,Bypass Surgery,Minor,"Dec 12, 2022",160171.3,7,NO,2.6,Urban
+PAT10402,CITY CARE,Knee Replacement,major,"Feb 13, 2023",149339.48,7,Yes,4.5,Semi-Urban
+PAT10509,Green Valley Hosp,Gallbladder Removal,Minor,"Jun 18, 2023",59166.3,1,Yes,,urban
+PAT11073,Green Valley Hosp,Cataract,major,06-05-2025,38396.1,10,No,4.5,Semi-Urban
+PAT11311,Apollo Med,Bypass Surgery,Major,08-09-2024,162409.14,10,No,1.7,Rural
+PAT10669,CITY CARE,Gallbladder Removal,major,22-11-2023,131243.02,3,Yes,1.1,Urban
+PAT10915,City Care,Cataract,MINOR,08-07-2024,68605.04,4,No,1.5,Rural
+PAT10231,City Care,Gallbladder Removal,major,"Dec 02, 2023",203625.04,7,yes,2.8,Rural
+PAT10730,Apollo Med,Bypass Surgery,Major,04-12-2024,48753.49,4,Yes,2.3,Urban
+PAT10703,Apollo Med,Bypass Surgery,Minor,"May 22, 2022",83017.98,9,NO,3.7,Urban
+PAT10869,CITY CARE,Bypass Surgery,Major,06-02-2022,4336.33,6,Yes,1.2,Urban
+PAT11445,Green Valley Hosp,Bypass Surgery,major,02-09-2022,239842.05,14,No,4.7,Rural
+PAT11318,City Care,Bypass Surgery,Major,18-02-2022,54038.97,11,Yes,3.8,Urban
+PAT10716,City Care,Gallbladder Removal,Major,08-28-2022,121511.4,8,Yes,6.4,urban
+PAT10125,CITY CARE,Appendectomy,MINOR,01-03-2024,-170802.61,10,Yes,3,urban
+PAT10687,City Care,Bypass Surgery,MINOR,04-22-2022,79753.88,12,NO,2.9,Urban
+PAT11407,City Care,Cataract,MINOR,28-02-2024,140010.35,ten,Yes,2.1,Urban
+PAT10551,Green Valley Hosp,Cataract,Major,"Apr 14, 2023",250820.54,6,NO,4.3,Rural
+PAT10747,Green Valley Hosp,Bypass Surgery,major,09-12-2023,226600.14,7,yes,4.2,Urban
+PAT10607,city care,Bypass Surgery,Minor,01-09-2023,86296.28,13,yes,4.7,urban
+PAT11498,CITY CARE,Gallbladder Removal,Minor,28-01-2023,176828.57,8,No,,Rural
+PAT11044,CITY CARE,Knee Replacement,Major,11-02-2023,228463.16,10,No,1.3,Urban
+PAT10808,CITY CARE,Gallbladder Removal,Major,03-09-2023,349323.13,8,yes,2.7,Semi-Urban
+PAT11032,City Care,Knee Replacement,MINOR,08-03-2024,,9,yes,4.4,Semi-Urban
+PAT10540,City Care,Knee Replacement,Minor,05-18-2022,-76831.54,2,Yes,2.2,urban
+PAT10577,city care,Appendectomy,Major,"Jun 04, 2025",118783.35,13,No,3,Semi-Urban
+PAT10796,city care,Cataract,MINOR,"Oct 08, 2022",93288.71,1,yes,4.4,urban
+PAT11220,Apollo Med,Appendectomy,major,22-12-2025,107533.19,3,Yes,3.4,Rural
+PAT10398,Green Valley Hosp,Bypass Surgery,Major,"Mar 07, 2024",126639.67,7,NO,4.5,Urban
+PAT10848,Apollo Med,Bypass Surgery,MINOR,29-12-2023,302881.45,12,NO,3.4,Semi-Urban
+PAT10938,City Care,Knee Replacement,MINOR,20-01-2025,262100.81,8,No,3.4,Rural
+PAT10089,CITY CARE,Gallbladder Removal,Minor,"Jun 23, 2022",108003.87,9,Yes,2.3,Semi-Urban
+PAT10888,city care,Knee Replacement,Minor,31-03-2023,77177.77,3,NO,2,urban
+PAT10191,Apollo Med,Cataract,Major,01-10-2025,46736.73,10,Yes,2.2,Urban
+PAT11430,Apollo Med,Cataract,Major,18-12-2025,211575.7,11,Yes,4.8,Urban
+PAT11298,city care,Bypass Surgery,Major,01-11-2022,172482.45,2,yes,3.3,Urban
+PAT10104,CITY CARE,Knee Replacement,Minor,24-09-2025,133424.98,5,No,,Semi-Urban
+PAT10897,City Care,Cataract,Major,04-17-2025,50636.09,10,NO,3.9,Urban
+PAT10035,Green Valley Hosp,Appendectomy,MINOR,08-27-2025,125625.05,13,Yes,2.2,Semi-Urban
+PAT11051,City Care,Knee Replacement,MINOR,07-14-2025,102317.48,1,NO,4.3,Semi-Urban
+PAT10248,CITY CARE,Bypass Surgery,Minor,"Oct 15, 2023",,3,NO,1.5,Semi-Urban
+PAT11213,Green Valley Hosp,Appendectomy,MINOR,"Apr 03, 2025",20196.1,7,Yes,6,urban
+PAT11293,Apollo Med,Cataract,Minor,27-03-2022,64107.32,2,NO,4.3,Rural
+PAT10070,Green Valley Hosp,Knee Replacement,Minor,13-08-2022,182805.86,2,No,4.2,Rural
+PAT10799,Apollo Med,Cataract,MINOR,25-08-2024,233897.43,6,Yes,,Semi-Urban
+PAT10852,City Care,Appendectomy,MINOR,03-02-2025,316944.11,3,No,1,Urban
+PAT10699,Green Valley Hosp,Appendectomy,Major,02-14-2022,198644.46,1,No,2.5,Rural
+PAT10737,city care,Cataract,MINOR,03-11-2025,41837.86,13,yes,4.5,Rural
+PAT10352,CITY CARE,Bypass Surgery,Major,"Sep 24, 2022",234192.09,12,No,4.2,Semi-Urban
+PAT11130,city care,Appendectomy,Major,12-05-2023,144140.51,14,yes,4.9,urban
+PAT10880,city care,Knee Replacement,Major,"Apr 05, 2022",124235.47,10,Yes,,Rural
+PAT10771,CITY CARE,Gallbladder Removal,major,10-07-2025,89210.32,6,yes,4.8,Rural
+PAT10377,Apollo Med,Bypass Surgery,MINOR,"Oct 02, 2022",46232,7,yes,1.4,Urban
+PAT10951,City Care,Knee Replacement,Major,"Aug 12, 2025",113984.2,14,Yes,2.6,Urban
+PAT10672,city care,Appendectomy,MINOR,12-10-2024,33853.66,12,No,2.3,Semi-Urban
+PAT10366,city care,Knee Replacement,Minor,"Feb 01, 2024",126043.51,10,NO,1.1,Semi-Urban
+PAT10986,CITY CARE,Appendectomy,MINOR,"Mar 15, 2024",153154.73,14,No,3.3,Semi-Urban
+PAT10859,Apollo Med,Bypass Surgery,Major,"Dec 15, 2025",215728.45,11,yes,3.7,urban
+PAT10514,city care,Knee Replacement,Minor,07-03-2023,261635.07,2,No,1.2,Rural
+PAT11257,city care,Cataract,MINOR,"Sep 08, 2025",202184.27,14,Yes,4.4,Urban
+PAT10851,Green Valley Hosp,Gallbladder Removal,major,23-07-2024,141413.04,3,Yes,2.6,Rural
+PAT10994,Apollo Med,Appendectomy,Minor,09-19-2022,90028.01,6,No,2.9,Semi-Urban
+PAT10606,CITY CARE,Bypass Surgery,MINOR,09-18-2024,154616.7,6,yes,1.7,Semi-Urban
+PAT10333,CITY CARE,Appendectomy,MINOR,18-05-2022,147151.56,3,No,3.1,urban
+PAT11375,Green Valley Hosp,Appendectomy,Minor,25-08-2022,44748.74,5,Yes,1.4,Rural
+PAT11128,Apollo Med,Knee Replacement,Minor,"May 08, 2023",98349.56,12,yes,1.8,Rural
+PAT11152,city care,Cataract,Minor,26-04-2023,72473.03,2,NO,2.1,urban
+PAT10563,Apollo Med,Gallbladder Removal,Major,12-02-2022,198611.41,6,yes,1.5,Rural
+PAT11248,city care,Bypass Surgery,MINOR,21-05-2022,-55441.99,12,Yes,4.1,urban
+PAT10241,CITY CARE,Appendectomy,Minor,07-03-2025,95378.82,5,Yes,5,Urban
+PAT10845,Apollo Med,Appendectomy,major,21-06-2024,202677.87,9,yes,2.4,Semi-Urban
+PAT11030,city care,Bypass Surgery,major,08-08-2024,159328.22,12,yes,4.7,Rural
+PAT11287,CITY CARE,Bypass Surgery,major,11-11-2024,-198903.31,7,Yes,2.1,Urban
+PAT10222,city care,Cataract,MINOR,09-04-2024,87549.88,9,No,1.1,Rural
+PAT10549,Apollo Med,Cataract,Major,09-25-2022,187456.06,10,Yes,4.8,Rural
+PAT11294,city care,Knee Replacement,major,"Nov 10, 2024",54270.89,7,Yes,2.9,urban
+PAT10993,Apollo Med,Knee Replacement,MINOR,19-01-2023,125859.13,14,yes,1.8,urban
+PAT10892,Green Valley Hosp,Bypass Surgery,Minor,"Sep 28, 2023",160906.82,5,NO,3.6,Semi-Urban
+PAT11085,CITY CARE,Cataract,Major,06-03-2023,72529.76,12,yes,2.3,urban
+PAT10526,Apollo Med,Appendectomy,MINOR,09-07-2025,,3,No,2.4,urban
+PAT10445,city care,Appendectomy,Major,10-19-2025,195538.88,10,yes,1.7,urban
+PAT11086,Apollo Med,Knee Replacement,major,12-08-2025,19372.21,4,Yes,2.3,Rural
+PAT10943,Green Valley Hosp,Appendectomy,MINOR,20-04-2025,99268.95,6,Yes,4.8,urban
+PAT11061,Apollo Med,Bypass Surgery,Minor,11-29-2024,231725.19,12,NO,3.6,Rural
+PAT11460,city care,Bypass Surgery,Minor,23-05-2023,78341.38,ten,Yes,1.4,Urban
+PAT10640,Apollo Med,Appendectomy,Major,"Nov 22, 2024",111910.97,9,No,3.8,Semi-Urban
+PAT10625,CITY CARE,Gallbladder Removal,Minor,27-02-2022,10189.67,5,yes,1.9,Urban
+PAT10014,city care,Bypass Surgery,Major,17-02-2023,23364.84,3,Yes,3.5,Urban
+PAT10165,Apollo Med,Gallbladder Removal,major,22-03-2022,120776.83,3,NO,1.9,Rural
+PAT10618,Green Valley Hosp,Cataract,Minor,03-27-2024,275950.37,10,yes,4.5,Semi-Urban
+PAT11415,City Care,Cataract,major,01-01-2022,213633.34,8,No,4,Semi-Urban
+PAT11036,City Care,Bypass Surgery,MINOR,"Aug 06, 2025",101505.8,11,No,3.6,urban
+PAT11182,City Care,Appendectomy,Minor,06-18-2025,155137.09,8,No,1.6,Semi-Urban
+PAT11327,Green Valley Hosp,Cataract,MINOR,"May 02, 2024",,4,yes,4.3,urban
+PAT10439,Apollo Med,Cataract,Minor,"Aug 26, 2023",-23616.93,6,NO,2.1,urban
+PAT11168,City Care,Appendectomy,Major,21-04-2024,126416.56,5,No,1,Urban
+PAT10405,Apollo Med,Gallbladder Removal,Major,"May 04, 2025",141005.37,7,NO,1.7,Urban
+PAT10593,Apollo Med,Bypass Surgery,Major,"Mar 20, 2024",23389.88,4,NO,4.9,Semi-Urban
+PAT11410,city care,Appendectomy,major,27-04-2025,44767.56,11,yes,2.2,Rural
+PAT11360,Green Valley Hosp,Gallbladder Removal,MINOR,27-06-2025,87169.02,ten,Yes,2.1,Urban
+PAT10477,city care,Bypass Surgery,major,"Mar 12, 2023",26071,1,yes,5,Semi-Urban
+PAT11334,Green Valley Hosp,Bypass Surgery,Major,06-04-2023,145906.28,13,yes,1.1,Rural
+PAT11428,CITY CARE,Gallbladder Removal,Major,01-17-2025,222468.24,2,No,1.6,urban
+PAT10025,CITY CARE,Appendectomy,MINOR,13-08-2023,318627.2,12,No,3.8,urban
+PAT10589,CITY CARE,Cataract,Minor,"Dec 06, 2024",115623.92,4,No,,urban
+PAT11105,Green Valley Hosp,Knee Replacement,Minor,"Jul 27, 2025",206151.23,13,No,3.4,Semi-Urban
+PAT10361,CITY CARE,Bypass Surgery,major,08-06-2025,82768.49,12,Yes,2.1,urban
+PAT10133,CITY CARE,Bypass Surgery,major,07-19-2024,305363.77,13,NO,2.4,Rural
+PAT10001,Apollo Med,Gallbladder Removal,Major,"Aug 20, 2022",229787.64,2,Yes,6.3,Semi-Urban
+PAT10293,City Care,Bypass Surgery,Minor,09-24-2025,205558.88,6,Yes,4.5,Rural
+PAT11043,city care,Knee Replacement,major,14-10-2022,180585.56,ten,Yes,2.2,Semi-Urban
+PAT11053,Apollo Med,Gallbladder Removal,major,09-24-2025,-246041.84,6,NO,6.1,urban
+PAT10886,Apollo Med,Appendectomy,MINOR,05-14-2024,155604.72,6,NO,4.6,Semi-Urban
+PAT11063,Green Valley Hosp,Knee Replacement,MINOR,"Dec 20, 2024",205225.23,9,Yes,3.3,Semi-Urban
+PAT10583,City Care,Appendectomy,major,"Oct 07, 2022",247149.14,14,Yes,2.3,Urban
+PAT10350,city care,Bypass Surgery,MINOR,"May 18, 2025",187454.99,5,NO,7.6,Urban
+PAT11107,Apollo Med,Cataract,Major,28-07-2025,156908.03,12,NO,8,Rural
+PAT10881,Green Valley Hosp,Bypass Surgery,major,07-07-2023,258547.92,7,No,3.2,Semi-Urban
+PAT10896,City Care,Cataract,Minor,15-02-2024,192598.82,2,Yes,2.1,Rural
+PAT10495,city care,Gallbladder Removal,Minor,15-08-2024,144542.07,13,yes,1.8,urban
+PAT10330,Green Valley Hosp,Knee Replacement,major,06-10-2023,112702.83,9,NO,3.1,urban
+PAT10053,City Care,Appendectomy,Major,05-03-2025,175734.93,11,Yes,3.8,Rural
+PAT10790,Green Valley Hosp,Gallbladder Removal,major,25-09-2022,165023.15,6,NO,,Urban
+PAT11197,Green Valley Hosp,Gallbladder Removal,Minor,06-17-2025,85637.92,13,NO,7.9,Urban
+PAT10913,city care,Knee Replacement,Minor,06-02-2025,205321.04,8,yes,2.8,Semi-Urban
+PAT10488,city care,Knee Replacement,Minor,"Apr 12, 2025",41025.32,2,Yes,4.2,Semi-Urban
+PAT10769,Green Valley Hosp,Bypass Surgery,MINOR,"Sep 19, 2023",138781.02,14,yes,3.1,Semi-Urban
+PAT10579,city care,Gallbladder Removal,major,13-10-2025,18509.13,8,Yes,4.3,Urban
+PAT10147,Green Valley Hosp,Knee Replacement,Major,06-06-2025,164380.13,6,yes,1.2,Rural
+PAT10544,Apollo Med,Knee Replacement,MINOR,12-20-2025,123638.11,11,No,3.1,urban
+PAT10149,CITY CARE,Appendectomy,major,"Oct 29, 2025",93056.62,1,NO,4.8,urban
+PAT10516,Green Valley Hosp,Appendectomy,MINOR,04-04-2023,177769,12,NO,6.1,urban
+PAT10885,city care,Knee Replacement,Minor,"Jun 09, 2024",162871.13,3,No,1.5,Semi-Urban
+PAT11242,Apollo Med,Appendectomy,MINOR,25-01-2025,-187877.91,9,yes,3.2,urban
+PAT10751,CITY CARE,Bypass Surgery,Minor,25-01-2023,228987.68,13,yes,2.7,urban
+PAT11006,Apollo Med,Gallbladder Removal,Major,08-20-2024,193350.93,4,No,3.2,Rural
+PAT10494,Green Valley Hosp,Cataract,Major,24-07-2022,113474.47,6,yes,3,Rural
+PAT10639,CITY CARE,Gallbladder Removal,Minor,10-12-2022,-41589.05,2,NO,2.7,Rural
+PAT10464,Green Valley Hosp,Appendectomy,major,08-18-2022,202689.41,12,Yes,3.6,Urban
+PAT10143,City Care,Bypass Surgery,Major,10-08-2022,114178.29,14,yes,3,urban
+PAT11150,Apollo Med,Cataract,Minor,11-03-2022,41086.03,2,No,4.4,Rural
+PAT11176,City Care,Appendectomy,MINOR,25-02-2023,104447.83,1,Yes,1.8,Semi-Urban
+PAT10238,CITY CARE,Appendectomy,Minor,18-03-2022,78019.09,12,yes,2.7,Rural
+PAT10752,Apollo Med,Gallbladder Removal,Minor,06-05-2025,185558.89,14,yes,3,Rural
+PAT10592,City Care,Knee Replacement,Major,"Oct 15, 2025",237080.18,3,yes,1.9,Rural
+PAT10629,Apollo Med,Knee Replacement,MINOR,"Jan 28, 2024",-14004.22,9,No,4.5,Urban
+PAT10924,Apollo Med,Gallbladder Removal,Major,01-04-2025,92015.55,5,No,4.5,urban
+PAT10830,Green Valley Hosp,Knee Replacement,major,07-30-2022,219604.44,3,Yes,1.8,Urban
+PAT11002,Green Valley Hosp,Cataract,Major,"Jun 11, 2023",150239.13,5,NO,2.7,Urban
+PAT10247,city care,Knee Replacement,major,14-10-2024,159806.38,9,NO,1.1,Urban
+PAT11013,Apollo Med,Knee Replacement,MINOR,10-02-2023,192209.97,2,Yes,3.2,Urban
+PAT10573,Green Valley Hosp,Appendectomy,major,08-07-2024,-231116.69,7,yes,4.2,Urban
+PAT11132,Green Valley Hosp,Bypass Surgery,major,"Oct 09, 2024",180662.21,7,Yes,4.6,urban
+PAT10383,Green Valley Hosp,Bypass Surgery,Minor,19-06-2024,166090.27,5,No,2.5,urban
+PAT10999,City Care,Cataract,major,"Dec 22, 2023",270664.43,11,NO,4.7,urban
+PAT10337,CITY CARE,Gallbladder Removal,Minor,08-16-2022,266464.78,2,Yes,2.7,Urban
+PAT10339,Apollo Med,Cataract,MINOR,08-08-2025,64292.47,4,No,4.9,Semi-Urban
+PAT10604,city care,Knee Replacement,Major,06-23-2022,90729.53,ten,No,4.4,Urban
+PAT11068,Green Valley Hosp,Gallbladder Removal,MINOR,11-08-2022,,13,NO,,Urban
+PAT10818,City Care,Gallbladder Removal,major,"Feb 04, 2023",347772.39,1,NO,6,Semi-Urban
+PAT10601,City Care,Knee Replacement,MINOR,12-04-2024,144551.96,14,Yes,4.8,urban
+PAT10744,City Care,Cataract,MINOR,08-02-2022,267952.4,13,No,2.4,urban
+PAT10215,City Care,Appendectomy,MINOR,25-06-2025,280064.78,5,No,,Rural
+PAT11348,Apollo Med,Gallbladder Removal,major,08-14-2025,,2,Yes,1.8,Semi-Urban
+PAT10168,City Care,Bypass Surgery,Minor,"Oct 08, 2025",115660,8,NO,2,Semi-Urban
+PAT10137,City Care,Gallbladder Removal,major,"May 30, 2025",137633.05,12,NO,,urban
+PAT10901,Green Valley Hosp,Cataract,Major,01-15-2025,196478.99,12,yes,3.4,Semi-Urban
+PAT10422,CITY CARE,Bypass Surgery,Major,09-07-2023,45532.05,8,NO,2.5,urban
+PAT10220,CITY CARE,Gallbladder Removal,major,"Dec 27, 2024",,12,yes,1.8,urban
+PAT10978,City Care,Knee Replacement,Minor,07-12-2024,185608.58,ten,yes,1.4,urban
+PAT11249,Apollo Med,Gallbladder Removal,Major,14-11-2024,228276.05,7,NO,2,Semi-Urban
+PAT10454,City Care,Appendectomy,MINOR,30-07-2023,120257.6,12,NO,,Urban
+PAT10519,CITY CARE,Bypass Surgery,major,16-03-2024,268020.75,11,yes,1.1,urban
+PAT11345,city care,Bypass Surgery,major,06-15-2023,155488.74,14,Yes,2.9,Semi-Urban
+PAT10355,Apollo Med,Appendectomy,MINOR,10-03-2022,73661.88,14,No,1.2,Rural
+PAT11305,City Care,Gallbladder Removal,Major,14-03-2024,168486.25,9,No,1.2,Semi-Urban
+PAT10992,Green Valley Hosp,Cataract,Major,02-05-2024,,10,NO,1.2,urban
+PAT10757,City Care,Gallbladder Removal,MINOR,06-12-2022,151386.8,3,NO,4.9,urban
+PAT11160,City Care,Gallbladder Removal,Minor,04-09-2022,,7,Yes,4.3,Urban
+PAT11380,CITY CARE,Bypass Surgery,Minor,"Jun 17, 2025",198304.21,4,yes,2.9,Urban
+PAT11480,Apollo Med,Bypass Surgery,MINOR,12-10-2022,182059.85,3,yes,4.9,Semi-Urban
+PAT10194,Green Valley Hosp,Bypass Surgery,major,24-02-2022,163276.56,10,Yes,7.5,Semi-Urban
+PAT11247,Apollo Med,Cataract,MINOR,12-08-2024,59634.65,2,yes,4.9,urban
+PAT10401,Apollo Med,Appendectomy,major,05-06-2023,149591.68,11,NO,1.4,urban
+PAT10665,City Care,Bypass Surgery,Major,"May 30, 2023",-178017.37,12,No,3.6,urban
+PAT11396,City Care,Cataract,MINOR,02-07-2023,,5,Yes,3.3,Rural
+PAT10403,City Care,Knee Replacement,Minor,"May 20, 2023",86052.87,9,NO,2.2,Semi-Urban
+PAT11317,City Care,Knee Replacement,MINOR,"Dec 22, 2024",85756.38,3,NO,4.5,Semi-Urban
+PAT11187,Apollo Med,Appendectomy,major,24-08-2022,191025.12,4,NO,2,urban
+PAT10731,Apollo Med,Cataract,major,25-07-2022,188594.91,7,Yes,4.9,Rural
+PAT10791,city care,Gallbladder Removal,Major,08-22-2025,268573.08,8,yes,3.9,Rural
+PAT11034,City Care,Gallbladder Removal,Minor,"Dec 16, 2025",79506.16,6,NO,2.6,urban
+PAT10322,city care,Cataract,Minor,26-09-2023,188314.99,5,yes,4,Rural
+PAT11275,CITY CARE,Knee Replacement,Major,"May 28, 2022",190927.86,8,No,1.5,Urban
+PAT11231,Apollo Med,Bypass Surgery,Minor,07-11-2024,222678.22,10,No,3.3,Urban
+PAT10636,CITY CARE,Knee Replacement,Minor,01-10-2023,187964.85,11,Yes,4.1,Semi-Urban
+PAT11093,City Care,Appendectomy,Major,24-12-2023,-206313.38,14,yes,1.1,Urban
+PAT10673,CITY CARE,Cataract,Major,22-01-2024,179242.95,10,Yes,,urban
+PAT10997,City Care,Cataract,Major,17-01-2025,234351.04,1,NO,3.3,urban
+PAT11218,Apollo Med,Gallbladder Removal,Major,29-12-2023,,8,NO,1.7,Urban
+PAT10649,city care,Knee Replacement,Major,03-02-2024,48555.53,ten,No,2.7,Semi-Urban
+PAT10572,city care,Knee Replacement,Minor,16-09-2023,158626.39,1,Yes,5.4,Urban
+PAT10312,CITY CARE,Appendectomy,MINOR,11-02-2023,119326.7,6,No,2.3,Urban
+PAT11136,city care,Appendectomy,major,18-05-2025,243104.38,2,NO,3.7,Rural
+PAT10325,Apollo Med,Cataract,MINOR,12-29-2022,122161.91,9,yes,6.4,Urban
+PAT10900,Apollo Med,Bypass Surgery,major,20-05-2022,97223.18,14,No,1.5,Rural
+PAT10612,city care,Cataract,Minor,07-14-2022,136310.91,14,NO,2.3,Rural
+PAT10855,CITY CARE,Cataract,Minor,23-12-2023,252856.08,11,No,4.1,urban
+PAT10983,City Care,Bypass Surgery,Major,28-03-2022,182995.94,6,yes,3.9,Urban
+PAT11336,Apollo Med,Knee Replacement,Major,09-16-2023,108927.85,13,NO,3,Urban
+PAT10432,city care,Gallbladder Removal,Minor,12-02-2024,188106.27,11,NO,1.1,Rural
+PAT10955,City Care,Bypass Surgery,Major,01-10-2025,84194.44,4,NO,3.5,Urban
+PAT11365,city care,Knee Replacement,Major,09-12-2023,-47333.37,1,Yes,1.1,Urban
+PAT10718,Green Valley Hosp,Bypass Surgery,Minor,27-02-2024,244749.49,1,Yes,1.1,Rural
+PAT10259,City Care,Gallbladder Removal,Major,06-10-2025,265498.26,5,yes,2.3,Semi-Urban
+PAT10622,CITY CARE,Cataract,major,08-19-2023,90028.98,11,yes,4.7,urban
+PAT10441,City Care,Cataract,major,13-06-2022,,3,Yes,7.6,Semi-Urban
+PAT10795,city care,Gallbladder Removal,Major,23-05-2023,180427.58,9,yes,4.9,Urban
+PAT10281,CITY CARE,Gallbladder Removal,MINOR,03-19-2023,103785.64,6,yes,2.5,Semi-Urban
+PAT10407,Apollo Med,Appendectomy,Major,06-02-2023,221629.67,3,NO,1.1,Urban
+PAT11211,CITY CARE,Appendectomy,Minor,05-04-2022,131900.7,10,NO,4,urban
+PAT10442,City Care,Appendectomy,MINOR,"Dec 18, 2022",44556.49,ten,No,3.3,Rural
+PAT10634,Green Valley Hosp,Bypass Surgery,MINOR,30-12-2024,209340.94,13,No,2.2,Urban
+PAT11423,City Care,Gallbladder Removal,MINOR,04-03-2023,185583.75,7,No,4,Rural
+PAT10899,Apollo Med,Knee Replacement,major,19-02-2025,214599.78,4,Yes,1.6,Semi-Urban
+PAT10459,Apollo Med,Cataract,Major,28-12-2024,155946.99,2,NO,1.9,Semi-Urban
+PAT10092,city care,Appendectomy,Major,11-20-2022,194357.79,9,yes,3.2,Semi-Urban
+PAT10574,city care,Cataract,MINOR,23-01-2023,256198.8,1,NO,2.9,urban
+PAT10977,City Care,Knee Replacement,major,"Feb 13, 2025",286751.41,14,Yes,2.7,urban
+PAT10381,Apollo Med,Appendectomy,major,"Feb 02, 2022",-136925.13,4,yes,4.1,urban
+PAT10503,Apollo Med,Gallbladder Removal,Minor,05-16-2024,115314.62,2,yes,1.3,urban
+PAT10686,city care,Bypass Surgery,MINOR,"Jan 06, 2023",136552.27,2,yes,,Rural
+PAT10475,CITY CARE,Knee Replacement,MINOR,12-07-2025,,14,No,1.2,urban
+PAT10931,city care,Bypass Surgery,Major,12-04-2023,-244729.5,11,NO,1.9,Semi-Urban
+PAT10557,city care,Cataract,major,"May 14, 2024",95973.26,11,yes,1.2,Rural
+PAT10658,City Care,Knee Replacement,major,24-04-2025,192979.59,13,NO,4.2,Semi-Urban
+PAT11154,Apollo Med,Bypass Surgery,Major,13-07-2022,242941.42,2,NO,1.2,Urban
+PAT10587,Green Valley Hosp,Knee Replacement,major,06-08-2024,88346.77,7,Yes,4.9,Urban
+PAT10562,Green Valley Hosp,Knee Replacement,Major,05-04-2024,113115.98,5,yes,3.2,Rural
+PAT10609,Green Valley Hosp,Cataract,major,20-05-2025,,12,NO,4.1,urban
+PAT10197,Green Valley Hosp,Bypass Surgery,Minor,"Nov 19, 2023",265912.29,5,Yes,2.1,Semi-Urban
+PAT11239,City Care,Knee Replacement,MINOR,11-02-2022,39911.37,14,No,2.1,Rural
+PAT10750,city care,Gallbladder Removal,Minor,05-12-2022,217272.31,2,No,1.1,Rural
+PAT11112,CITY CARE,Cataract,Minor,11-08-2024,120553.19,11,No,1.2,Rural
+PAT10017,Apollo Med,Appendectomy,Major,28-08-2022,221364.96,9,No,2.4,urban
+PAT10061,City Care,Knee Replacement,MINOR,"Feb 11, 2025",67448,6,NO,3,Rural
+PAT10481,CITY CARE,Appendectomy,Major,07-20-2023,76397.3,1,Yes,3,urban
+PAT10575,city care,Knee Replacement,Minor,"May 07, 2024",240590.06,2,Yes,3.7,Rural
+PAT10471,CITY CARE,Appendectomy,MINOR,01-25-2022,-121227.97,11,No,1.4,Urban
+PAT11451,city care,Appendectomy,Minor,11-27-2025,297609.52,14,yes,3.4,Urban
+PAT11281,CITY CARE,Appendectomy,MINOR,30-09-2022,179597.05,8,yes,1.9,Semi-Urban
+PAT10763,City Care,Knee Replacement,MINOR,25-10-2023,179150.94,7,NO,4.1,urban
+PAT10781,Apollo Med,Cataract,Minor,08-05-2025,188418.37,10,No,2.6,Rural
+PAT10135,CITY CARE,Bypass Surgery,Minor,01-13-2024,39622,7,Yes,2.8,Urban
+PAT10635,City Care,Cataract,major,01-04-2024,141672.18,14,NO,1.5,Rural
+PAT10460,Apollo Med,Knee Replacement,major,01-08-2023,101925.02,13,NO,1.7,Rural
+PAT11100,city care,Gallbladder Removal,Major,"Mar 24, 2025",119267.42,6,No,4,Rural
+PAT10552,CITY CARE,Cataract,Minor,"Jun 02, 2022",158059.53,2,No,3.9,Urban
+PAT10708,Apollo Med,Gallbladder Removal,Minor,16-06-2023,184994.44,6,yes,,urban
+PAT10865,CITY CARE,Knee Replacement,MINOR,02-09-2024,126219.05,3,Yes,1.1,urban
+PAT11089,Green Valley Hosp,Appendectomy,MINOR,31-10-2025,44888.07,6,yes,2.9,urban
+PAT10787,Apollo Med,Cataract,MINOR,"Nov 04, 2025",259536.97,13,Yes,4.3,Semi-Urban
+PAT11230,City Care,Bypass Surgery,Major,06-22-2025,293898.08,13,NO,2.2,urban
+PAT10008,Green Valley Hosp,Appendectomy,major,03-11-2024,-65176.04,6,NO,2.4,Rural
+PAT10077,city care,Knee Replacement,MINOR,01-04-2025,75443.53,3,NO,3,Urban
+PAT10058,city care,Cataract,Major,06-10-2023,130826.5,13,No,1.8,Semi-Urban
+PAT10959,CITY CARE,Cataract,MINOR,06-06-2022,132890.32,8,NO,2.9,Urban
+PAT10762,City Care,Knee Replacement,Major,05-09-2023,97374.88,10,No,2.7,urban
+PAT10884,Apollo Med,Cataract,Major,"Jun 21, 2025",63566.96,2,Yes,3.8,Urban
+PAT10424,city care,Cataract,Major,"Mar 02, 2024",121730.25,11,No,3.8,Semi-Urban
+PAT11401,city care,Knee Replacement,Minor,13-10-2025,134241.63,9,No,4.6,Semi-Urban
+PAT10480,Green Valley Hosp,Bypass Surgery,Major,13-02-2024,99011.03,4,NO,4.3,Urban
+PAT10496,Green Valley Hosp,Bypass Surgery,major,30-06-2024,47545.9,10,yes,1.9,Rural
+PAT11408,CITY CARE,Knee Replacement,Major,07-11-2023,145006.68,2,yes,3.6,urban
+PAT11343,Apollo Med,Cataract,Minor,"Feb 25, 2024",93191.76,10,NO,6.9,Rural
+PAT11388,City Care,Gallbladder Removal,Minor,14-12-2022,124577.99,7,NO,4.9,Semi-Urban
+PAT10412,Apollo Med,Bypass Surgery,Major,20-10-2023,210601.75,5,Yes,4.8,Semi-Urban
+PAT11165,Apollo Med,Knee Replacement,Major,"Oct 26, 2024",45833.64,6,Yes,1.9,Urban
+PAT10088,Green Valley Hosp,Cataract,major,"Feb 16, 2022",138799.24,1,NO,5.8,Rural
+PAT10998,Green Valley Hosp,Cataract,Major,14-11-2025,81017.22,11,NO,3.3,urban
+PAT10819,City Care,Appendectomy,MINOR,"Nov 23, 2025",162038.36,9,No,3,Urban
+PAT10323,City Care,Knee Replacement,Minor,25-01-2023,,11,yes,3.7,Urban
+PAT10766,CITY CARE,Appendectomy,MINOR,08-14-2023,115602.7,12,Yes,2.7,Semi-Urban
+PAT10321,CITY CARE,Knee Replacement,Major,28-05-2022,137663.58,2,NO,4.3,Rural
+PAT10060,city care,Gallbladder Removal,Minor,11-26-2025,127027.53,8,NO,3.2,Rural
+PAT10926,CITY CARE,Knee Replacement,Minor,26-06-2023,4877.39,10,yes,3,Rural
+PAT10836,Apollo Med,Bypass Surgery,MINOR,11-20-2022,239321.4,4,NO,1,Urban
+PAT10979,city care,Gallbladder Removal,Minor,10-10-2025,196505.2,12,Yes,4.8,Rural
+PAT11409,CITY CARE,Appendectomy,major,11-10-2022,221964.76,5,Yes,3.1,Semi-Urban
+PAT11443,City Care,Gallbladder Removal,Major,15-07-2025,320587.93,5,No,1.4,urban
+PAT11457,CITY CARE,Appendectomy,MINOR,25-03-2022,151679.44,6,Yes,2.5,Semi-Urban
+PAT11325,Green Valley Hosp,Gallbladder Removal,MINOR,12-11-2022,173739.21,4,Yes,4.3,Semi-Urban
+PAT11180,city care,Appendectomy,Minor,10-20-2024,182995.42,10,Yes,4.8,Urban
+PAT10296,city care,Cataract,Major,01-02-2022,212855.21,9,yes,2.9,Semi-Urban
+PAT11339,Apollo Med,Knee Replacement,Minor,"Feb 05, 2025",152409.06,ten,yes,7.6,Urban
+PAT10271,city care,Bypass Surgery,major,12-01-2025,-6002.23,2,yes,1,Semi-Urban
+PAT10046,city care,Bypass Surgery,Major,17-10-2022,306752.91,5,No,1.1,Semi-Urban
+PAT11110,Apollo Med,Gallbladder Removal,major,"Feb 09, 2025",89444.37,11,Yes,,Semi-Urban
+PAT11133,Green Valley Hosp,Cataract,Minor,05-02-2023,150627.64,6,NO,4.2,urban
+PAT10360,Green Valley Hosp,Gallbladder Removal,MINOR,17-03-2025,83806.48,3,yes,1.2,urban
+PAT10016,CITY CARE,Knee Replacement,Major,01-01-2024,97914.28,6,No,,Rural
+PAT10493,CITY CARE,Bypass Surgery,MINOR,04-12-2023,129252.67,8,No,,Semi-Urban
+PAT10815,Apollo Med,Knee Replacement,major,25-06-2025,134644.51,6,Yes,2.8,Rural
+PAT10193,CITY CARE,Gallbladder Removal,Minor,29-07-2022,211378.23,1,Yes,1.1,Semi-Urban
+PAT11185,Green Valley Hosp,Cataract,major,"Dec 24, 2023",156214.22,10,Yes,4.7,Rural
+PAT10867,Apollo Med,Gallbladder Removal,MINOR,09-28-2023,-238738.23,12,NO,4,Urban
+PAT11425,City Care,Appendectomy,major,01-18-2025,150870.84,4,Yes,4.8,Urban
+PAT10806,Apollo Med,Cataract,Minor,"Jan 19, 2022",229647.6,1,NO,1.4,Semi-Urban
+PAT10539,Apollo Med,Cataract,major,15-12-2024,,7,NO,,Semi-Urban
+PAT10438,city care,Appendectomy,MINOR,"Nov 22, 2024",296897.47,7,Yes,4.6,Semi-Urban
+PAT10140,CITY CARE,Gallbladder Removal,Major,"Nov 25, 2023",182247.61,14,Yes,4.2,Rural
+PAT11222,Green Valley Hosp,Cataract,major,21-07-2025,-28059.77,10,NO,1.9,urban
+PAT10889,Apollo Med,Knee Replacement,Minor,07-12-2023,262627.59,10,No,2.8,Semi-Urban
+PAT10467,city care,Appendectomy,Minor,07-07-2025,87356.55,5,NO,5.4,urban
+PAT11038,city care,Cataract,major,15-04-2023,228822.61,10,Yes,2.9,Semi-Urban
+PAT11111,City Care,Appendectomy,major,13-09-2025,154479.63,3,NO,2.6,Semi-Urban
+PAT10265,City Care,Appendectomy,Major,08-16-2024,259491.38,6,No,4.2,Rural
+PAT10262,Green Valley Hosp,Cataract,Minor,11-11-2023,195460.89,14,yes,3.3,Rural
+PAT11246,Apollo Med,Appendectomy,MINOR,11-02-2022,269987.72,9,yes,4.8,Urban
+PAT11016,Apollo Med,Bypass Surgery,major,21-03-2025,198781.35,3,Yes,1.6,Urban
+PAT10755,city care,Bypass Surgery,Major,11-30-2022,163279.71,2,Yes,3.9,Semi-Urban
+PAT11283,City Care,Appendectomy,Major,"Nov 26, 2025",205014.62,8,NO,1.3,Rural
+PAT10003,city care,Knee Replacement,Major,03-23-2025,115686.99,4,NO,2,Semi-Urban
+PAT11378,City Care,Gallbladder Removal,Minor,12-05-2024,94668.7,7,NO,3.3,urban
+PAT10473,Green Valley Hosp,Cataract,major,22-11-2025,169621.23,3,yes,4.8,Urban
+PAT10661,CITY CARE,Knee Replacement,Minor,"Sep 30, 2024",274902.92,14,NO,1.5,Rural
+PAT10139,CITY CARE,Appendectomy,major,"Dec 30, 2024",299498.12,3,No,1.2,Urban
+PAT11091,Green Valley Hosp,Appendectomy,MINOR,"Jan 25, 2024",60580.49,4,Yes,4.4,Rural
+PAT10515,CITY CARE,Bypass Surgery,Minor,03-09-2025,171226.78,7,Yes,3.9,Semi-Urban
+PAT10342,Apollo Med,Cataract,MINOR,30-06-2022,65435.54,6,yes,1.3,Semi-Urban
+PAT11080,CITY CARE,Appendectomy,Major,12-04-2022,-158859.87,7,yes,3.8,Rural
+PAT11328,City Care,Knee Replacement,Major,"Aug 19, 2025",,7,NO,1.4,urban
+PAT10940,CITY CARE,Knee Replacement,Major,24-06-2025,212482,8,Yes,4.8,urban
+PAT10051,city care,Cataract,Major,08-13-2024,175223.82,3,NO,2.2,urban
+PAT11489,CITY CARE,Knee Replacement,Minor,02-21-2023,305262.98,2,No,2,Rural
+PAT10530,Apollo Med,Cataract,Minor,03-26-2023,113594.12,11,yes,1.5,urban
+PAT11329,City Care,Cataract,Major,07-06-2025,346726.55,10,Yes,,Semi-Urban
+PAT10434,Apollo Med,Knee Replacement,MINOR,"Dec 30, 2023",176239.33,ten,NO,2.3,Semi-Urban
+PAT10537,CITY CARE,Bypass Surgery,Minor,04-04-2023,191359.17,12,yes,2.5,Urban
+PAT10695,city care,Gallbladder Removal,Major,20-04-2025,233663.49,12,No,3.2,Rural
+PAT11381,City Care,Gallbladder Removal,major,08-07-2025,121822.39,3,Yes,1.9,Rural
+PAT11210,Green Valley Hosp,Cataract,major,20-11-2025,224173.94,7,yes,2,Urban
+PAT10555,City Care,Cataract,Major,09-17-2025,187549.35,11,yes,4.7,Semi-Urban
+PAT11153,CITY CARE,Cataract,MINOR,10-01-2025,166774.09,4,NO,7.2,Rural
+PAT10950,City Care,Gallbladder Removal,MINOR,08-02-2023,134463.19,13,No,,urban
+PAT10359,CITY CARE,Knee Replacement,Minor,03-31-2023,126783.83,4,No,7.3,Rural
+PAT11268,city care,Knee Replacement,major,10-09-2024,86246.9,11,yes,2.7,Rural
+PAT10255,CITY CARE,Appendectomy,Minor,04-07-2025,189420.55,2,Yes,3.1,urban
+PAT10390,Apollo Med,Bypass Surgery,major,"Apr 03, 2023",177516.28,10,NO,4.5,Rural
+PAT10720,city care,Cataract,Minor,"Feb 11, 2023",226400.42,12,No,2.3,Rural
+PAT11178,Apollo Med,Appendectomy,Minor,11-09-2022,62097.38,ten,No,,Semi-Urban
+PAT10371,CITY CARE,Knee Replacement,major,01-25-2024,160797.61,5,NO,3,urban
+PAT10945,Apollo Med,Bypass Surgery,Minor,12-11-2023,209533.24,3,yes,1.8,Rural
+PAT10987,CITY CARE,Appendectomy,Major,19-06-2025,11394.62,14,NO,2.8,Semi-Urban
+PAT10158,Green Valley Hosp,Cataract,Major,27-09-2023,183565.41,7,Yes,2.9,urban
+PAT10411,Green Valley Hosp,Appendectomy,Major,"Aug 16, 2023",,5,NO,3.4,Rural
+PAT11003,Green Valley Hosp,Appendectomy,Minor,"Mar 09, 2023",228581.22,1,Yes,1.5,Urban
+PAT11295,Apollo Med,Appendectomy,major,"Apr 20, 2024",,14,Yes,1.2,Urban
+PAT10484,Apollo Med,Gallbladder Removal,Major,"Feb 04, 2022",179576.91,12,yes,,urban
+PAT10146,Apollo Med,Cataract,Minor,24-07-2022,147304.86,8,NO,3.4,Rural
+PAT11418,Green Valley Hosp,Bypass Surgery,major,01-19-2023,,14,Yes,2.3,urban
+PAT10826,Green Valley Hosp,Bypass Surgery,major,30-09-2024,140587.39,7,NO,1,urban
+PAT11442,City Care,Bypass Surgery,MINOR,"Mar 02, 2023",130154.9,11,Yes,3.5,urban
+PAT10843,Apollo Med,Knee Replacement,major,03-07-2023,150638.41,13,yes,5.4,Rural
+PAT10576,CITY CARE,Appendectomy,Major,19-10-2024,111125.42,8,NO,3.9,Urban
+PAT10837,Apollo Med,Cataract,major,18-11-2024,159764.96,8,NO,1.8,urban
+PAT10203,city care,Gallbladder Removal,Minor,17-06-2025,229504.54,13,No,3.9,Rural
+PAT10588,Green Valley Hosp,Appendectomy,major,04-05-2023,118973.94,11,NO,3.3,Semi-Urban
+PAT10290,CITY CARE,Gallbladder Removal,MINOR,15-07-2024,131254.5,12,NO,4,Rural
+PAT11435,Green Valley Hosp,Knee Replacement,Minor,26-09-2023,45378.95,ten,NO,1.3,Urban
+PAT10862,Apollo Med,Appendectomy,Minor,04-06-2023,175438.6,9,Yes,3.5,Urban
+PAT10213,City Care,Appendectomy,MINOR,01-12-2022,147846.19,10,yes,2.2,urban
+PAT11382,Apollo Med,Bypass Surgery,Minor,"May 06, 2024",-268629.21,1,NO,3.5,Semi-Urban
+PAT11204,City Care,Gallbladder Removal,major,"Aug 19, 2023",-119315.56,4,NO,2.2,Urban
+PAT10380,CITY CARE,Knee Replacement,major,08-02-2025,-135632.92,1,yes,4,urban
+PAT10099,City Care,Cataract,MINOR,14-10-2025,134071.01,2,yes,4.3,Semi-Urban
+PAT11159,City Care,Appendectomy,MINOR,11-07-2023,-33539.85,13,NO,1.3,Urban
+PAT11200,city care,Knee Replacement,Major,17-02-2023,143680.49,6,No,7.2,Urban
+PAT10504,City Care,Cataract,major,12-10-2023,131927.72,8,NO,3.2,Rural
+PAT10596,Apollo Med,Knee Replacement,major,19-09-2023,124718.6,12,yes,4.3,urban
+PAT10103,CITY CARE,Gallbladder Removal,MINOR,02-03-2022,124483.44,8,No,3.5,urban
+PAT10039,Apollo Med,Knee Replacement,Minor,16-07-2023,140369.07,8,No,3.1,Rural
+PAT10340,Green Valley Hosp,Knee Replacement,Minor,"Jul 01, 2024",183512.53,12,No,4.3,Urban
+PAT10002,Green Valley Hosp,Appendectomy,MINOR,09-07-2025,-44134.34,1,Yes,3.9,Rural
+PAT10451,Green Valley Hosp,Bypass Surgery,Major,"Sep 08, 2023",194309.96,3,yes,2.1,Urban
+PAT11092,City Care,Appendectomy,major,01-16-2025,196673.72,6,yes,2.4,Urban
+PAT11232,Green Valley Hosp,Gallbladder Removal,Minor,04-19-2023,144332.13,8,Yes,3.6,Rural
+PAT10608,City Care,Knee Replacement,major,17-06-2024,86329.9,5,No,3.3,Rural
+PAT10420,Green Valley Hosp,Knee Replacement,MINOR,13-12-2022,158059.94,12,yes,3.8,Urban
+PAT11277,Apollo Med,Gallbladder Removal,MINOR,24-05-2022,106413.71,12,No,1.6,Urban
+PAT10846,city care,Gallbladder Removal,major,"Oct 06, 2023",205785.93,1,No,3.1,Semi-Urban
+PAT11363,city care,Appendectomy,major,14-06-2023,145959.56,12,Yes,,Urban
+PAT11433,city care,Appendectomy,major,26-03-2025,168462.6,1,Yes,3.2,Urban
+PAT10111,City Care,Gallbladder Removal,MINOR,25-07-2023,193832.19,9,NO,4.2,Rural
+PAT10224,CITY CARE,Knee Replacement,Major,"Jun 23, 2025",20769.23,11,NO,2.5,urban
+PAT10942,Apollo Med,Bypass Surgery,MINOR,18-05-2025,-174865.75,5,NO,3.9,urban
+PAT10452,CITY CARE,Appendectomy,Major,"Apr 07, 2023",143955.54,8,NO,3.8,Semi-Urban
+PAT10073,Apollo Med,Bypass Surgery,MINOR,02-18-2023,59557.14,2,No,3.4,Semi-Urban
+PAT10047,Apollo Med,Cataract,Minor,23-04-2023,-12003.66,1,yes,4.7,urban
+PAT10638,Green Valley Hosp,Cataract,major,"Jun 14, 2023",81795.63,14,Yes,3.4,Urban
+PAT10113,CITY CARE,Gallbladder Removal,MINOR,11-21-2024,43880.98,12,No,2.5,urban
+PAT10096,Green Valley Hosp,Cataract,major,27-06-2024,181289.32,10,No,4.9,urban
+PAT11238,Green Valley Hosp,Appendectomy,MINOR,10-01-2025,111709.44,6,Yes,1.5,urban
+PAT11147,City Care,Gallbladder Removal,MINOR,"Jun 16, 2022",156386.34,12,NO,3.4,Urban
+PAT10106,Apollo Med,Knee Replacement,MINOR,13-01-2023,156322.93,4,No,3.5,Rural
+PAT11041,Green Valley Hosp,Appendectomy,MINOR,02-03-2024,185450.76,8,NO,4.9,urban
+PAT11122,Green Valley Hosp,Gallbladder Removal,Minor,"Aug 07, 2023",97063.88,2,NO,3.4,Urban
+PAT11346,City Care,Knee Replacement,major,18-06-2022,85631.89,8,yes,3.4,Rural
+PAT11406,CITY CARE,Appendectomy,major,17-09-2024,189124.87,10,Yes,2.4,Semi-Urban
+PAT11389,City Care,Cataract,Minor,13-02-2024,244326.8,8,No,3.4,Rural
+PAT10698,CITY CARE,Bypass Surgery,major,"Jan 22, 2025",115543.13,12,Yes,7.1,Urban
